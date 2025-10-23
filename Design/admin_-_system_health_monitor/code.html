@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>System Health Monitor</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex h-screen flex-col">
+<header class="flex h-16 shrink-0 items-center justify-between border-b border-background-light/10 dark:border-background-dark/10 bg-white/5 px-6 dark:bg-black/5">
+<div class="flex items-center gap-4">
+<div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined text-xl"> aod </span>
+</div>
+<h2 class="text-lg font-bold text-gray-800 dark:text-white">Admin Dashboard</h2>
+</div>
+<nav class="hidden items-center gap-6 text-sm font-medium lg:flex">
+<a class="text-gray-600 transition-colors hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">Home</a>
+<a class="text-gray-600 transition-colors hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">Content</a>
+<a class="text-gray-600 transition-colors hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">Analytics</a>
+<a class="font-semibold text-primary" href="#">System</a>
+<a class="text-gray-600 transition-colors hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">Monetization</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="relative rounded-full p-2 text-gray-600 transition-colors hover:bg-gray-200 hover:text-primary dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-primary">
+<span class="material-symbols-outlined"> notifications </span>
+<span class="absolute right-2 top-2 block h-2 w-2 rounded-full bg-red-500"></span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSp3Nukyy7dJdEJsoHreuxfRmPMbBC-YYdWI7GH8x_wdGlk-Ps5GHqcwpRNsiZji4xQD0eEmEi7siSOAF279LY4LYK1KCR9I0pnF4SeryaqcNIYaPk8NlA0_VZjDI9XHGaOJXF95HD__9YaT4Xoypt5rzUA49DnqsLpWBgd_jXsPkY9SDwQ7Do6Q8G5mYi2nelAJPoldMWoXUlUrB_KGpDobEQpebIC-L0h83xktLKK7GwUpybior0WCu0byljkll0EW-BJ1CQZkY");'></div>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto p-6 md:p-8 lg:p-10">
+<div class="mx-auto max-w-7xl">
+<div class="mb-8 flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white">System Health Monitor</h1>
+<div class="flex items-center gap-2 rounded-lg bg-white/10 p-1 dark:bg-black/10">
+<button class="rounded-md px-3 py-1 text-sm font-medium text-gray-600 transition-colors hover:bg-white/50 dark:text-gray-300 dark:hover:bg-black/50">Real-time</button>
+<button class="rounded-md bg-white px-3 py-1 text-sm font-medium text-primary shadow-sm dark:bg-gray-800">24 Hours</button>
+<button class="rounded-md px-3 py-1 text-sm font-medium text-gray-600 transition-colors hover:bg-white/50 dark:text-gray-300 dark:hover:bg-black/50">7 Days</button>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<div class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-900/50">
+<div class="flex items-center justify-between">
+<h3 class="text-sm font-medium text-gray-500 dark:text-gray-400">Server Load</h3>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500"> dns </span>
+</div>
+<p class="mt-2 text-3xl font-bold text-gray-900 dark:text-white">75%</p>
+<div class="mt-1 flex items-center gap-1 text-sm text-green-500">
+<span class="material-symbols-outlined text-base"> arrow_upward </span>
+<span>+5% from yesterday</span>
+</div>
+</div>
+<div class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-900/50">
+<div class="flex items-center justify-between">
+<h3 class="text-sm font-medium text-gray-500 dark:text-gray-400">DB Performance</h3>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500"> database </span>
+</div>
+<p class="mt-2 text-3xl font-bold text-gray-900 dark:text-white">92%</p>
+<div class="mt-1 flex items-center gap-1 text-sm text-red-500">
+<span class="material-symbols-outlined text-base"> arrow_downward </span>
+<span>-2% from yesterday</span>
+</div>
+</div>
+<div class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-900/50">
+<div class="flex items-center justify-between">
+<h3 class="text-sm font-medium text-gray-500 dark:text-gray-400">API Response</h3>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500"> timer </span>
+</div>
+<p class="mt-2 text-3xl font-bold text-gray-900 dark:text-white">180ms</p>
+<div class="mt-1 flex items-center gap-1 text-sm text-green-500">
+<span class="material-symbols-outlined text-base"> arrow_upward </span>
+<span>-10ms from yesterday</span>
+</div>
+</div>
+<div class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-900/50">
+<div class="flex items-center justify-between">
+<h3 class="text-sm font-medium text-gray-500 dark:text-gray-400">Storage Usage</h3>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500"> hard_drive </span>
+</div>
+<p class="mt-2 text-3xl font-bold text-gray-900 dark:text-white">80%</p>
+<div class="mt-1 flex items-center gap-1 text-sm text-yellow-500">
+<span class="material-symbols-outlined text-base"> warning </span>
+<span>Nearing capacity</span>
+</div>
+</div>
+</div>
+<div class="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
+<div class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-900/50">
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white">Server Load Over Time</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Last 24 Hours</p>
+<div class="mt-4 h-64">
+<svg class="h-full w-full" fill="none" preserveAspectRatio="none" viewBox="-15 0 490 150" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="chart-gradient" x1="0" x2="0" y1="0" y2="100%">
+<stop stop-color="var(--tw-color-primary)" stop-opacity="0.2"></stop>
+<stop offset="1" stop-color="var(--tw-color-primary)" stop-opacity="0"></stop>
+</linearGradient>
+</defs>
+<path d="M0 109C18.15 109 18.15 21 36.31 21C54.46 21 54.46 41 72.62 41C90.77 41 90.77 93 108.92 93C127.08 93 127.08 33 145.23 33C163.38 33 163.38 101 181.54 101C199.69 101 199.69 61 217.85 61C236.00 61 236.00 45 254.15 45C272.31 45 272.31 121 290.46 121C308.62 121 308.62 149 326.77 149C344.92 149 344.92 1 363.08 1C381.23 1 381.23 81 399.38 81C417.54 81 417.54 129 435.69 129C453.85 129 453.85 25 472.00 25 V150 H0 V109 Z" fill="url(#chart-gradient)"></path>
+<path d="M0 109C18.15 109 18.15 21 36.31 21C54.46 21 54.46 41 72.62 41C90.77 41 90.77 93 108.92 93C127.08 93 127.08 33 145.23 33C163.38 33 163.38 101 181.54 101C199.69 101 199.69 61 217.85 61C236.00 61 236.00 45 254.15 45C272.31 45 272.31 121 290.46 121C308.62 121 308.62 149 326.77 149C344.92 149 344.92 1 363.08 1C381.23 1 381.23 81 399.38 81C417.54 81 417.54 129 435.69 129C453.85 129 453.85 25 472.00 25" stroke="var(--tw-color-primary)" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</div>
+<div class="mt-2 flex justify-between text-xs font-medium text-gray-500 dark:text-gray-400">
+<span>12AM</span><span>6AM</span><span>12PM</span><span>6PM</span><span>Now</span>
+</div>
+</div>
+<div class="rounded-lg bg-white p-6 shadow-sm dark:bg-gray-900/50">
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white">DB Performance by Region</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Current active users</p>
+<div class="mt-4 grid h-64 grid-cols-4 items-end gap-4 px-2">
+<div class="flex flex-col items-center gap-2">
+<div class="w-full rounded-t-lg bg-primary/20" style="height: 60%">
+<div class="h-full w-full rounded-t-lg bg-primary"></div>
+</div>
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">NA</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-full rounded-t-lg bg-primary/20" style="height: 90%">
+<div class="h-full w-full rounded-t-lg bg-primary"></div>
+</div>
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">EU</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-full rounded-t-lg bg-primary/20" style="height: 45%">
+<div class="h-full w-full rounded-t-lg bg-primary"></div>
+</div>
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">Asia</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-full rounded-t-lg bg-primary/20" style="height: 75%">
+<div class="h-full w-full rounded-t-lg bg-primary"></div>
+</div>
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">SA</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

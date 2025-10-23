@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex min-h-screen w-full flex-col">
+<header class="sticky top-0 z-10 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto flex items-center justify-between whitespace-nowrap px-4 py-3 sm:px-6 lg:px-8">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-slate-800 dark:text-white">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-xl font-bold">Streamline</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-primary" href="#">Live</a>
+<a class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Videos</a>
+<a class="text-sm font-medium text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Categories</a>
+</nav>
+</div>
+<div class="flex flex-1 items-center justify-end gap-4">
+<div class="relative w-full max-w-xs">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+<svg class="h-5 w-5 text-slate-500 dark:text-slate-400" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</div>
+<input class="w-full rounded-lg border-0 bg-slate-200/50 dark:bg-slate-800/50 py-2 pl-10 pr-4 text-sm text-slate-800 dark:text-white placeholder:text-slate-500 dark:placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark" placeholder="Search" value=""/>
+</div>
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-slate-600 dark:text-slate-300 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 hover:text-primary dark:hover:text-primary transition-colors">
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z"></path>
+</svg>
+</button>
+<div class="h-10 w-10 aspect-square rounded-full bg-cover bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCw1OBIKrfpRKuTuNNPevF_k0TtzhwxfHdfknBlQL94AtEdGR_p3zMiLotnVX2yHKwW7MWTHfe1VXfO8iP73KMqxsIzRIP91FgpTQ5tTcu5ipni6qleeldMYr4g7UBKPJ2aZc8vXJgnUWxqtm7ZooMPab3f9OP-oTI48_qQspS7uPaKa1wkK7oM7yFiU20AFIt4S9l9PVeq5VKXHMoSiS9XWErTWF4kOndUBuuL8YmRfk9eyUgbJ1-IHcSJpNC1NSWggPuB1kwEmzw");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<div class="container mx-auto px-4 py-8 sm:px-6 lg:px-8">
+<div class="w-full">
+<div class="@container">
+<div class="w-full">
+<div class="relative min-h-[400px] w-full overflow-hidden rounded-xl bg-cover bg-center" style='background-image: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent 40%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAhHSNGsy1QHoAue5ePBFdU6yRuC0qV_QjwzE_bNLKFsQ38-xiFtLZgL4L1LCfyhjdFIWpMl0eNlKrQ5ycz1zl3-4foyCW06RkKPi4lQkw9wZRYqSSOEnh1JGP7YrMLD23XVGPWOblB6XZ5sOVG5kNo2oA1JM8dzdx4cU4ieQxWilsVZLHrjegnf3vNndMTDDipMuRYDdTuIpbQGCAlaxdyD6YhT-j4mp5dbicCk10PjU3XbTG0cZAo7jpz35TTueyg4Z-Vm9k4Ap0");'>
+<div class="absolute bottom-0 left-0 p-6 md:p-8">
+<h1 class="text-3xl font-bold text-white md:text-4xl">Welcome to Streamline</h1>
+<p class="mt-2 max-w-lg text-slate-200">Your one-stop destination for the best live streams and video content.</p>
+</div>
+</div>
+</div>
+</div>
+<section class="mt-12">
+<h2 class="text-2xl font-bold text-slate-800 dark:text-white">Featured Videos</h2>
+<div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+<div class="group flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-center bg-no-repeat aspect-video bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2Qqpgeyp_jhUxJeq-Hgc8sRuh0nSGywcqlw6hn7dLOGbQBtRH1ULLovK99I8KMs02f71q9LTvrKRadqX0XFkRr3gk_bPQRhQFHqS7-CMOyyjR0SpCXudL3cIIpU2qfVnutqcdrb5eTHGU0BySsjG9JlbIa3JxqtSmszZ3abSyNuzmO1wAbUS8GGbndNI6bWWZZBY-03Mf6KkjyOshbSZxw-D_XVTgNt3H3AdnwuWv7JEyoTC9Vb2R_kff7BAfJpjncScUXkAVHug");'>
+<div class="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity">
+<svg class="h-12 w-12 text-white" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M240,128a15.79,15.79,0,0,1-10.44,14.84l-136,72a16,16,0,0,1-23.56-14.84V40a16,16,0,0,1,23.56-14.84l136,72A15.79,15.79,0,0,1,240,128Z"></path>
+</svg>
+</div>
+</div>
+<div>
+<h3 class="font-semibold text-slate-800 dark:text-white">Design Principles for Developers</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">A masterclass on UI/UX fundamentals</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-center bg-no-repeat aspect-video bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2Qqpgeyp_jhUxJeq-Hgc8sRuh0nSGywcqlw6hn7dLOGbQBtRH1ULLovK99I8KMs02f71q9LTvrKRadqX0XFkRr3gk_bPQRhQFHqS7-CMOyyjR0SpCXudL3cIIpU2qfVnutqcdrb5eTHGU0BySsjG9JlbIa3JxqtSmszZ3abSyNuzmO1wAbUS8GGbndNI6bWWZZBY-03Mf6KkjyOshbSZxw-D_XVTgNt3H3AdnwuWv7JEyoTC9Vb2R_kff7BAfJpjncScUXkAVHug");'>
+<div class="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity">
+<svg class="h-12 w-12 text-white" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M240,128a15.79,15.79,0,0,1-10.44,14.84l-136,72a16,16,0,0,1-23.56-14.84V40a16,16,0,0,1,23.56-14.84l136,72A15.79,15.79,0,0,1,240,128Z"></path>
+</svg>
+</div>
+</div>
+<div>
+<h3 class="font-semibold text-slate-800 dark:text-white">The Art of Storytelling</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Crafting compelling narratives</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-center bg-no-repeat aspect-video bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2Qqpgeyp_jhUxJeq-Hgc8sRuh0nSGywcqlw6hn7dLOGbQBtRH1ULLovK99I8KMs02f71q9LTvrKRadqX0XFkRr3gk_bPQRhQFHqS7-CMOyyjR0SpCXudL3cIIpU2qfVnutqcdrb5eTHGU0BySsjG9JlbIa3JxqtSmszZ3abSyNuzmO1wAbUS8GGbndNI6bWWZZBY-03Mf6KkjyOshbSZxw-D_XVTgNt3H3AdnwuWv7JEyoTC9Vb2R_kff7BAfJpjncScUXkAVHug");'>
+<div class="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity">
+<svg class="h-12 w-12 text-white" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M240,128a15.79,15.79,0,0,1-10.44,14.84l-136,72a16,16,0,0,1-23.56-14.84V40a16,16,0,0,1,23.56-14.84l136,72A15.79,15.79,0,0,1,240,128Z"></path>
+</svg>
+</div>
+</div>
+<div>
+<h3 class="font-semibold text-slate-800 dark:text-white">Future of AI</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Exploring the next wave of innovation</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-center bg-no-repeat aspect-video bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2Qqpgeyp_jhUxJeq-Hgc8sRuh0nSGywcqlw6hn7dLOGbQBtRH1ULLovK99I8KMs02f71q9LTvrKRadqX0XFkRr3gk_bPQRhQFHqS7-CMOyyjR0SpCXudL3cIIpU2qfVnutqcdrb5eTHGU0BySsjG9JlbIa3JxqtSmszZ3abSyNuzmO1wAbUS8GGbndNI6bWWZZBY-03Mf6KkjyOshbSZxw-D_XVTgNt3H3AdnwuWv7JEyoTC9Vb2R_kff7BAfJpjncScUXkAVHug");'>
+<div class="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity">
+<svg class="h-12 w-12 text-white" fill="currentColor" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+<path d="M240,128a15.79,15.79,0,0,1-10.44,14.84l-136,72a16,16,0,0,1-23.56-14.84V40a16,16,0,0,1,23.56-14.84l136,72A15.79,15.79,0,0,1,240,128Z"></path>
+</svg>
+</div>
+</div>
+<div>
+<h3 class="font-semibold text-slate-800 dark:text-white">Sustainable Living</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Tips for an eco-friendly lifestyle</p>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-12">
+<h2 class="text-2xl font-bold text-slate-800 dark:text-white">Live Now</h2>
+<div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+<div class="group flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-center bg-no-repeat aspect-video bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD19cpMcUrLkBRbUyRMUD-xETsurqMiohQi5U9sV2M22yDXkvjBD1b4RlspchiEcEluEvRoyXZLq3XFyreO8YqGBa_RTEJSfpkoobX6pAf-LMc5uVjUuaZjZO5r_PIasEkANxPD8tgwZyF8SYbg2p0rJnDeEHqNRiFHZpyfsDeojbplLWhUbaOnJZUb5XgRaZkuMM83VEqUv6FO1lQLeupwHx1Aqe9VVOL5biiX4-6DXXjt88lasxCl-HxLJ0OZhaeaELa_z2JL04g");'>
+<div class="absolute top-2 left-2 rounded bg-red-600 px-2 py-0.5 text-xs font-semibold uppercase text-white">Live</div>
+</div>
+<div>
+<h3 class="font-semibold text-slate-800 dark:text-white">Tech Conference Live</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Join the tech conference live stream</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-center bg-no-repeat aspect-video bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTdhWyABlMT3g-PligxFvVon0E4N1defIOdaKpSpDVnV7S4pDwueeItjzcEqC1o_KsVF3dbc0O765IdrBJpU3tFZ0Qrr3hEZcuXrEnmma57kaL4XtSRrZyyXJLQ5ptCGS3HNJAC35Ls_Wt5yL8EnlF-G6jJGj6pAJuCBP9BFO5hGh-Nz-1XOIHp0kXApstsguEdezlETSTC3OOSMzUkPUk7GZ3dcD4DGy8PLGbTNC5SFT54M1RFwLUgEETmqWnVC_JIF5HsS_XE7Y");'>
+<div class="absolute top-2 left-2 rounded bg-red-600 px-2 py-0.5 text-xs font-semibold uppercase text-white">Live</div>
+</div>
+<div>
+<h3 class="font-semibold text-slate-800 dark:text-white">Cooking Show Live</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Watch the cooking show live</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="relative w-full overflow-hidden rounded-lg bg-center bg-no-repeat aspect-video bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsG_WeeM_9hqLc_OsRxSC94Mi8QxWqpDinEq27FhtJKrzn9uuax3kg88oFnZbMZcQxbJPtHARQeL2bwHZREywzwdZqmHVXt467KgDsZ62PQkaDXDYDmbnbwx2D2tCXjv_r328S174x0cpgoFgmpMUxlCY9O1ro19fjGbXDVbWxu7GRtGiW8kUIsQDu7HIaUZKOeyF9mSVQOHAGalSamALAkcHbPIsA2eAvZ9A0jitZD8b_ccxqJ-EqOGS-Ax5KCH4HtO4xAPVi-28");'>
+<div class="absolute top-2 left-2 rounded bg-red-600 px-2 py-0.5 text-xs font-semibold uppercase text-white">Live</div>
+</div>
+<div>
+<h3 class="font-semibold text-slate-800 dark:text-white">Music Concert Live</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Enjoy the music concert live</p>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-12">
+<h2 class="text-2xl font-bold text-slate-800 dark:text-white">New Videos</h2>
+<div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+<div class="group flex flex-col gap-3">
+<div class="w-full overflow-hidden rounded-lg bg-center bg-no-repeat aspect-video bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAqdtny_0ga1tvV1SWNFzxCcmyeh699UWq8kzEHywtjJEfGJa987QgnS9ZcdPO_upVnvJieKv2D8xH0UDFHfzkDnHfLXG7WFsSlZfsQuSakUIVulhDlaJ96TKG_ur0534CLZkpXMIBsJqqcjT_ToyrsWPZFHarFj3y9ixW4857NDdxo9VccWCs6ge2I_gZIVMd_MawyTjw4hiP9lk6-cLEPM5opj7UYGUEzuCF4yYiiz-wisQCtPmadWVSIcvmrR7eK9yn2d9AE6wU");'></div>
+<div>
+<h3 class="font-semibold text-slate-800 dark:text-white">Tech Conference Highlights</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Highlights from the tech conference</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="w-full overflow-hidden rounded-lg bg-center bg-no-repeat aspect-video bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCmQlLzTvOgXv_Oy-NYiJTje499lXx7_6o5sYAQHN4uSmfb1Dgr29_gME1rwWDpUKkkxgySZ0GjOGDawy5un7pmfGCPDgaVYAehWbOYw5cks_XcAnZxTWpfKxKkhksNp0PNVwaIBcVhDxsMPiBblhsmd9gIfuMcmIkQOcnYBB_vtc3JtX_cpHzCIwK6wP830BN3Bo_LR18I8m56FN0o6HmWf9XALOfDSOgy7Iq8Lp3qtY5pgFec9tlxqSVsrj0Faf2NI-wbYEFUUxE");'></div>
+<div>
+<h3 class="font-semibold text-slate-800 dark:text-white">Cooking Show Episode 1</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">First episode of the cooking show</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="w-full overflow-hidden rounded-lg bg-center bg-no-repeat aspect-video bg-cover transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB-hMiFgIN6OezLCuLbkOKsiYkinaJVUzl_Qesn25T1EliBLRTkP7WQCOvvthxM9m9g_AEQyW9DL1bI4P9ucGl80zDndXMoAkYjvlBtvUkl-5947_HgvjAg1EZVwbngTGWhbD50743YEERId2C_6-7lj2I6K7-66X9vSTRpzON21gdpIw_gFOe-rMi-L2oFHIjfWcXOTIxOlIjTeOW092_dOAHeQU_kpegw7k7dukX5yyXODPMPQ3Y8YCAulhhntVqbbvNajYjXFZw");'></div>
+<div>
+<h3 class="font-semibold text-slate-800 dark:text-white">Music Concert Encore</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Encore performance from the music concert</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+</div>
+</body></html>

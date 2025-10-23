@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Account Deletion Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#bd0f0f",
+              "background-light": "#f8f6f6",
+              "background-dark": "#221010",
+              "neutral-100": "#f3f4f6",
+              "neutral-200": "#e5e7eb",
+              "neutral-300": "#d1d5db",
+              "neutral-400": "#9ca3af",
+              "neutral-500": "#6b7280",
+              "neutral-600": "#4b5563",
+              "neutral-700": "#374151",
+              "neutral-800": "#1f2937",
+              "neutral-900": "#111827",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-neutral-800 dark:text-neutral-200">
+<div class="flex flex-col min-h-screen">
+<header class="border-b border-neutral-200/50 dark:border-neutral-800/50">
+<div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-4">
+<svg class="h-6 w-6 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<h1 class="text-xl font-bold text-neutral-900 dark:text-neutral-100">Streamr</h1>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium text-neutral-600 hover:text-primary dark:text-neutral-300 dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-neutral-600 hover:text-primary dark:text-neutral-300 dark:hover:text-primary transition-colors" href="#">Live</a>
+<a class="text-sm font-medium text-neutral-600 hover:text-primary dark:text-neutral-300 dark:hover:text-primary transition-colors" href="#">Videos</a>
+<a class="text-sm font-medium text-neutral-600 hover:text-primary dark:text-neutral-300 dark:hover:text-primary transition-colors" href="#">Categories</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full text-neutral-500 hover:bg-neutral-100 dark:text-neutral-400 dark:hover:bg-neutral-800 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8LXN3QEH7NR2hqy_I7Lywsq7v6F2b4oHwC-eUpsULnAhx0js-Lpb6zt5H-rnkYl0a_LNW1UIGYEoMTAgwdeULGbnYezeRJZjJXEV5cU5bgKptdBtM8blpiZbokAiCvjs7_5J2JZyeXUf_QoTV7CfQxbDucUNnVOsM4aCDsZzysp456yOIPTuO4Ryj_u8bvNgvmVtFBZxcV1jRbstWGZLWE_1E3g5MWuG0uQRars_6evmYijbsMXppOQVmrSxx202Zv2wI17i-OZw");'></div>
+</div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-md space-y-8">
+<div class="bg-background-light dark:bg-neutral-900/50 p-8 rounded-lg border border-neutral-200/50 dark:border-neutral-800/50 text-center">
+<div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
+<span class="material-symbols-outlined text-primary text-3xl"> warning </span>
+</div>
+<h2 class="mt-6 text-2xl font-extrabold text-neutral-900 dark:text-neutral-100">Confirm Account Deletion</h2>
+<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">
+              Are you absolutely sure you want to delete your account? This action is permanent and cannot be undone. You will lose all your data, including:
+            </p>
+<ul class="mt-4 list-disc list-inside text-left text-sm text-neutral-600 dark:text-neutral-400 space-y-1">
+<li>Watch History</li>
+<li>Comments &amp; Reactions</li>
+<li>Your Watchlist</li>
+<li>All personalized settings</li>
+</ul>
+<div class="mt-8 flex flex-col sm:flex-row sm:justify-center gap-4">
+<button class="w-full sm:w-auto inline-flex justify-center rounded-md border border-transparent bg-primary px-6 py-3 text-base font-medium text-white shadow-sm hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-colors">
+                Confirm Deletion
+              </button>
+<button class="w-full sm:w-auto inline-flex justify-center rounded-md border border-neutral-300 dark:border-neutral-700 bg-transparent px-6 py-3 text-base font-medium text-neutral-700 dark:text-neutral-300 shadow-sm hover:bg-neutral-100 dark:hover:bg-neutral-800/50 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-colors">
+                Cancel
+              </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

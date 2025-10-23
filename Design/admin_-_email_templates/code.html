@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Email Templates Management</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0f83bd",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex min-h-screen">
+<aside class="w-64 bg-background-light dark:bg-background-dark p-6 flex flex-col justify-between border-r border-primary/20 dark:border-primary/30">
+<nav class="flex flex-col gap-4">
+<h2 class="text-primary font-bold text-2xl mb-6">YourBrand</h2>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">video_library</span>
+<span class="font-medium">Videos</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg bg-primary/20 dark:bg-primary/30 text-primary font-semibold" href="#">
+<span class="material-symbols-outlined">mail</span>
+<span class="font-medium">Email Templates</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-medium">Users</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-slate-700 dark:text-slate-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-medium">Settings</span>
+</a>
+</nav>
+<div class="flex items-center gap-3">
+<img alt="Admin Avatar" class="w-10 h-10 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv_mfiQwJkmpW1B_D1_hAiAO8RA9wRjUpeqnJ0GTk3-aRsUxIQfnGsLEm401atuCXHlQlKpnIMO_dpZ6KTgmH1IMCTWUWucqvd-VxQLg27dd0j_mDt9TIGjrUm3WyhrdW-vJ7snLFJNPQ7Q9bWb3omsV-LqIzGZFA_dygiJ8jHMDZ2o5Je0wTR3vpu6s3t6BtJ3os3zzMskVYFhWB0uz2zaTSNUyIvctGn-5YT8hL-A5hFkMSSCb4B2gZV9eSpTMcrvHwNILR7SKc"/>
+<div>
+<p class="font-semibold text-slate-800 dark:text-slate-200">Admin User</p>
+<a class="text-sm text-primary hover:underline" href="#">Logout</a>
+</div>
+</div>
+</aside>
+<main class="flex-1 p-8">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-center mb-8">
+<div>
+<h1 class="text-3xl font-bold text-slate-900 dark:text-white">Email Templates</h1>
+<p class="text-slate-500 dark:text-slate-400 mt-1">Manage and customize email templates for automated communications.</p>
+</div>
+<button class="bg-primary text-white font-bold py-2 px-4 rounded-lg flex items-center gap-2 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">add</span>
+<span>Create New Template</span>
+</button>
+</div>
+<div class="bg-background-light dark:bg-background-dark/50 rounded-xl border border-primary/20 dark:border-primary/30 overflow-hidden">
+<table class="w-full text-left">
+<thead class="bg-primary/10 dark:bg-primary/20">
+<tr>
+<th class="p-4 font-semibold text-slate-700 dark:text-slate-300">Template Name</th>
+<th class="p-4 font-semibold text-slate-700 dark:text-slate-300">Description</th>
+<th class="p-4 font-semibold text-slate-700 dark:text-slate-300">Last Modified</th>
+<th class="p-4 font-semibold text-slate-700 dark:text-slate-300">Status</th>
+<th class="p-4 font-semibold text-slate-700 dark:text-slate-300">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-primary/20 dark:divide-primary/30">
+<tr class="hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors">
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Welcome Email</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">Sent to new users upon registration.</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">2023-11-15</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">
+<svg class="w-2 h-2 mr-1.5" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3"></circle></svg>
+                    Active
+                  </span>
+</td>
+<td class="p-4">
+<a class="text-primary font-semibold hover:underline" href="#">Edit</a>
+</td>
+</tr>
+<tr class="hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors">
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Password Reset</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">Sent when a user requests a password reset.</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">2023-11-10</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">
+<svg class="w-2 h-2 mr-1.5" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3"></circle></svg>
+                    Active
+                  </span>
+</td>
+<td class="p-4">
+<a class="text-primary font-semibold hover:underline" href="#">Edit</a>
+</td>
+</tr>
+<tr class="hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors">
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Subscription Confirmation</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">Sent after a successful subscription purchase.</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">2023-11-05</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">
+<svg class="w-2 h-2 mr-1.5" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3"></circle></svg>
+                    Active
+                  </span>
+</td>
+<td class="p-4">
+<a class="text-primary font-semibold hover:underline" href="#">Edit</a>
+</td>
+</tr>
+<tr class="hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors">
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">Notification Digest</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">Weekly summary of new content and updates.</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">2023-10-28</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-300">
+<svg class="w-2 h-2 mr-1.5" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3"></circle></svg>
+                    Inactive
+                  </span>
+</td>
+<td class="p-4">
+<a class="text-primary font-semibold hover:underline" href="#">Edit</a>
+</td>
+</tr>
+<tr class="hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors">
+<td class="p-4 text-slate-800 dark:text-slate-200 font-medium">New Video Alert</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">Sent when a new video is published.</td>
+<td class="p-4 text-slate-500 dark:text-slate-400">2023-10-20</td>
+<td class="p-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300">
+<svg class="w-2 h-2 mr-1.5" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3"></circle></svg>
+                    Active
+                  </span>
+</td>
+<td class="p-4">
+<a class="text-primary font-semibold hover:underline" href="#">Edit</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

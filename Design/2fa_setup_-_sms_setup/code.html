@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>2FA SMS Setup</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Spline+Sans:wght@400;500;700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0f83bd",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Spline Sans"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Spline Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="flex flex-col items-center justify-center min-h-screen p-4">
+<div class="w-full max-w-md mx-auto">
+<div class="text-center mb-8">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white">Set up 2FA via SMS</h1>
+<p class="mt-2 text-gray-600 dark:text-gray-400">Add an extra layer of security to your account. You'll enter a code sent to your phone to log in.</p>
+</div>
+<div class="bg-white dark:bg-background-dark/50 p-8 rounded-lg shadow-md border border-gray-200 dark:border-gray-700">
+<form class="space-y-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="phone-number">Phone Number</label>
+<div class="mt-1 relative rounded-md shadow-sm">
+<input class="block w-full rounded-md border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white focus:border-primary focus:ring-primary sm:text-sm p-4" id="phone-number" name="phone-number" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+<p class="mt-2 text-sm text-red-600 dark:text-red-400 hidden" id="phone-error">Please enter a valid phone number.</p>
+</div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary" type="button">
+            Send Verification Code
+          </button>
+<div class="border-t border-gray-200 dark:border-gray-700 my-6"></div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="verification-code">Verification Code</label>
+<div class="mt-1">
+<input class="block w-full rounded-md border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white focus:border-primary focus:ring-primary sm:text-sm p-4" id="verification-code" name="verification-code" placeholder="Enter 6-digit code" type="text"/>
+</div>
+<p class="mt-2 text-sm text-red-600 dark:text-red-400 hidden" id="code-error">The verification code is incorrect.</p>
+</div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary" type="submit">
+            Verify &amp; Enable
+          </button>
+</form>
+</div>
+<p class="mt-6 text-center text-xs text-gray-500 dark:text-gray-400">
+        By enabling 2FA, you agree to receive SMS messages for verification. Message and data rates may apply.
+      </p>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cookie Consent Banner</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              "display": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display flex items-end justify-center min-h-screen p-4">
+<div class="fixed bottom-0 left-0 right-0 w-full bg-background-light dark:bg-background-dark shadow-[0_-2px_10px_rgba(0,0,0,0.1)] dark:shadow-[0_-2px_10px_rgba(0,0,0,0.3)]">
+<div class="max-w-6xl mx-auto p-6">
+<div class="flex flex-col md:flex-row md:items-center md:gap-8">
+<div class="flex-grow">
+<h3 class="text-xl font-bold text-gray-900 dark:text-white">We value your privacy</h3>
+<p class="text-sm text-gray-700 dark:text-gray-300 mt-2">
+                        We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking "Accept All", you consent to our use of cookies. You can manage your preferences or reject all non-essential cookies. For more information, please see our <a class="text-primary underline hover:text-primary/80" href="#">Cookie Policy</a>.
+                    </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-3 mt-6 md:mt-0 flex-shrink-0">
+<button class="px-6 py-2.5 rounded-lg text-sm font-bold bg-primary/20 hover:bg-primary/30 text-primary transition-colors duration-200">
+                        Customize
+                    </button>
+<button class="px-6 py-2.5 rounded-lg text-sm font-bold bg-background-light dark:bg-background-dark border border-gray-300 dark:border-gray-600 text-gray-800 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors duration-200">
+                        Reject All
+                    </button>
+<button class="px-6 py-2.5 rounded-lg text-sm font-bold bg-primary text-white hover:bg-primary/90 transition-colors duration-200">
+                        Accept All
+                    </button>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

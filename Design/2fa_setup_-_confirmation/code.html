@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>2FA Setup Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              "display": ["Spline Sans"]
+            },
+            borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen flex-col">
+<header class="border-b border-gray-200/50 dark:border-gray-700/50">
+<div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-4">
+<svg class="h-6 w-6 text-gray-900 dark:text-white" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">Streamr</h1>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Home</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Live</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Videos</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Podcasts</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Community</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="rounded-full p-2 text-gray-600 hover:bg-gray-200/50 hover:text-primary dark:text-gray-300 dark:hover:bg-gray-700/50 dark:hover:text-primary">
+<span class="material-symbols-outlined text-2xl"> notifications </span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC50WaaCk_n0BGiuLs27uArJcOagp7xIYZY0KlK5FC3YSLS34GkxPKStBqEHbVOhXBRQXT1JFnFe5oHNaoWR99igtiU9Gu2UUyj3kTcW2LECOwgzdKLkozDmwROgy3skKuaUnKy8qM8Y38pgcOQmdXXMdckkGxHTU-nGf8MLY68eb_9s8bmhEjdkoSkn89vYcTSzd_Zo6ACc_n4mXgHQpfSXTIo6IyqWgJyEhkdQCCWQn4cFtevUhzBAoYK8F5lWUBmBIvj57f_lzk");'></div>
+</div>
+</div>
+</header>
+<main class="flex flex-1 items-center justify-center py-12 sm:px-6 lg:px-8">
+<div class="w-full max-w-md space-y-8 rounded-xl bg-white/50 p-8 shadow-lg backdrop-blur-sm dark:bg-background-dark/50">
+<div class="text-center">
+<div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-4xl"> verified_user </span>
+</div>
+<h2 class="mt-6 text-3xl font-bold tracking-tight text-gray-900 dark:text-white">2FA Setup Complete!</h2>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">Your account is now protected with two-factor authentication.</p>
+</div>
+<div class="space-y-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="backup-codes">Your Backup Codes</label>
+<div class="mt-1 relative">
+<textarea class="block w-full resize-none rounded-lg border border-gray-300 bg-gray-100 p-3 text-sm text-gray-700 dark:border-gray-600 dark:bg-background-dark dark:text-gray-300" id="backup-codes" name="backup-codes" readonly="" rows="5">f8a2-b9c1-d4e5-f6g7
+h3i4-j5k6-l7m8-n9p0
+q1r2-s3t4-u5v6-w7x8
+y9z0-a1b2-c3d4-e5f6
+g7h8-i9j0-k1l2-m3n4</textarea>
+<button class="absolute top-2 right-2 rounded-lg p-1.5 text-gray-500 hover:bg-gray-200 dark:text-gray-400 dark:hover:bg-gray-700" onclick="navigator.clipboard.writeText(document.getElementById('backup-codes').value)">
+<span class="material-symbols-outlined text-xl"> content_copy </span>
+</button>
+</div>
+<p class="mt-2 text-xs text-gray-500 dark:text-gray-400">
+                Please store these codes in a safe place. You can use them to access your account if you lose your device.
+              </p>
+</div>
+<div class="flex items-center justify-center gap-2 rounded-lg bg-primary/10 p-3 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary"> download </span>
+<a class="text-sm font-medium text-primary hover:underline" href="#">Download Codes</a>
+</div>
+</div>
+<div>
+<a class="flex w-full items-center justify-center rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#">
+              Continue to Dashboard
+            </a>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

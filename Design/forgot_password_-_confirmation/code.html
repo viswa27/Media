@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Streamr - Forgot Password</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0f83bd",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "content-light": "#111827",
+                        "content-dark": "#e5e7eb",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-content-light dark:text-content-dark">
+<div class="flex flex-col min-h-screen">
+<header class="w-full">
+<div class="container mx-auto flex items-center justify-between px-4 sm:px-6 lg:px-8 py-4">
+<div class="flex items-center gap-3">
+<svg class="text-primary" fill="none" height="32" viewBox="0 0 48 48" width="32" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<h1 class="text-2xl font-bold">Streamr</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-primary/10 dark:hover:bg-primary/20">
+<span class="material-symbols-outlined">
+                            notifications
+                        </span>
+</button>
+<div class="w-10 h-10 rounded-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAttkb8mwzFGaRX8uWNe3ydUx-CJ0r_iokTHuo0HGUE1upAqIpZWOAYu5Pi4hB8NetPZfZigRGHpmK2zRjeHnQyfREyLI2u0IThw2Fubb7quxryDmakbFSn0F34sz0QIu63k67Ji5LLy2F43r26tEjD03qmYYFK7FTlopoxmPFIPFaTHvXJS_NFfyHpROBLowBChau0H6b9LIzx-wgymoJHSFWMOn-E0aEkR7ydAZRC4KjxoisB-98lstUYA-1heozEex__HgAUqC4')"></div>
+</div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-md space-y-8 text-center">
+<div>
+<div class="mx-auto flex items-center justify-center h-16 w-16 rounded-full bg-primary/10">
+<span class="material-symbols-outlined text-primary text-4xl">
+                            mark_email_read
+                        </span>
+</div>
+<h2 class="mt-6 text-3xl font-extrabold text-content-light dark:text-content-dark">
+                        Check your inbox
+                    </h2>
+<p class="mt-2 text-base text-content-light/80 dark:text-content-dark/80">
+                        We've sent a password reset link to your email address. Please follow the instructions to create a new password.
+                    </p>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 p-4 rounded-lg text-sm text-content-light/70 dark:text-content-dark/70">
+<p>Didn't receive the email? Check your spam or junk folder, or try sending the request again.</p>
+</div>
+<div>
+<a class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-medium rounded-lg text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:focus:ring-offset-background-dark" href="#">
+                        Back to Sign In
+                    </a>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

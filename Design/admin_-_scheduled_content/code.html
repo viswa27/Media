@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Scheduled Content</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0f83bd",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen">
+<aside class="w-64 bg-background-light dark:bg-background-dark border-r border-gray-200 dark:border-gray-800 flex flex-col">
+<div class="h-16 flex items-center px-6 border-b border-gray-200 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path></svg>
+</div>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">Streamline</h1>
+</div>
+</div>
+<nav class="flex-1 px-4 py-6 space-y-2">
+<a class="flex items-center gap-3 px-4 py-2 text-sm font-medium rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined">home</span>
+          Home
+        </a>
+<a class="flex items-center gap-3 px-4 py-2 text-sm font-medium rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined">analytics</span>
+          Analytics
+        </a>
+<a class="bg-primary/20 text-primary flex items-center gap-3 px-4 py-2 text-sm font-medium rounded-lg" href="#">
+<span class="material-symbols-outlined">folder</span>
+          Content
+        </a>
+<a class="flex items-center gap-3 px-4 py-2 text-sm font-medium rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined">group</span>
+          Audience
+        </a>
+<a class="flex items-center gap-3 px-4 py-2 text-sm font-medium rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined">comment</span>
+          Comments
+        </a>
+<a class="flex items-center gap-3 px-4 py-2 text-sm font-medium rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">
+<span class="material-symbols-outlined">subtitles</span>
+          Subtitles
+        </a>
+</nav>
+</aside>
+<div class="flex-1 flex flex-col">
+<header class="h-16 flex items-center justify-between px-8 border-b border-gray-200 dark:border-gray-800">
+<div>
+<nav class="flex items-center text-sm font-medium text-gray-500 dark:text-gray-400">
+<a class="hover:text-gray-700 dark:hover:text-gray-200" href="#">Content</a>
+<span class="mx-2">/</span>
+<span class="text-gray-800 dark:text-gray-200">Scheduled</span>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBNhK9cPMp5uhmBbr236hXAZLD6pAGpQDb_eMnIatbq09Upb0I8mPBx1tF4yIXSPAyPExjjc631D6jezyHXXt49AGl00tavE_tHWzdolQoOYXfSY7Y5ZGu2KYW8V4vcNtgJTizvaPst6LCIaaBeRg1mJxLiHDrn1I-tYSdhB7glkz0JDGt069zoUk8ooUXQPJXiUDht4ST6B-xHX9v3Y87d3Z2KE-I-Z0riVXVsQxuOdnWTJ4DY1b2UQYQp4H-CiuPW4G_NintwCrA");'></div>
+</div>
+</header>
+<main class="flex-1 p-8">
+<div class="max-w-7xl mx-auto">
+<div class="mb-8">
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white">Scheduled Content</h2>
+<p class="mt-1 text-gray-600 dark:text-gray-400">Manage your upcoming video and live stream releases.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+<div class="bg-background-light dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800 p-4">
+<div class="flex items-center justify-between mb-4">
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">chevron_left</span>
+</button>
+<h3 class="font-semibold text-center text-gray-900 dark:text-white">July 2024</h3>
+<div class="w-9"></div>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center text-sm">
+<div class="font-medium text-gray-500 dark:text-gray-400">S</div>
+<div class="font-medium text-gray-500 dark:text-gray-400">M</div>
+<div class="font-medium text-gray-500 dark:text-gray-400">T</div>
+<div class="font-medium text-gray-500 dark:text-gray-400">W</div>
+<div class="font-medium text-gray-500 dark:text-gray-400">T</div>
+<div class="font-medium text-gray-500 dark:text-gray-400">F</div>
+<div class="font-medium text-gray-500 dark:text-gray-400">S</div>
+<div class="col-start-2 h-10 flex items-center justify-center">1</div>
+<div class="h-10 flex items-center justify-center">2</div>
+<div class="h-10 flex items-center justify-center">3</div>
+<div class="h-10 flex items-center justify-center">4</div>
+<div class="h-10 flex items-center justify-center bg-primary text-white rounded-full">5</div>
+<div class="h-10 flex items-center justify-center">6</div>
+<div class="h-10 flex items-center justify-center">7</div>
+<div class="h-10 flex items-center justify-center">8</div>
+<div class="h-10 flex items-center justify-center">9</div>
+<div class="h-10 flex items-center justify-center">10</div>
+<div class="h-10 flex items-center justify-center">11</div>
+<div class="h-10 flex items-center justify-center">12</div>
+<div class="h-10 flex items-center justify-center">13</div>
+<div class="h-10 flex items-center justify-center">14</div>
+<div class="h-10 flex items-center justify-center">15</div>
+<div class="h-10 flex items-center justify-center">16</div>
+<div class="h-10 flex items-center justify-center">17</div>
+<div class="h-10 flex items-center justify-center">18</div>
+<div class="h-10 flex items-center justify-center">19</div>
+<div class="h-10 flex items-center justify-center">20</div>
+<div class="h-10 flex items-center justify-center">21</div>
+<div class="h-10 flex items-center justify-center">22</div>
+<div class="h-10 flex items-center justify-center">23</div>
+<div class="h-10 flex items-center justify-center">24</div>
+<div class="h-10 flex items-center justify-center">25</div>
+<div class="h-10 flex items-center justify-center">26</div>
+<div class="h-10 flex items-center justify-center">27</div>
+<div class="h-10 flex items-center justify-center">28</div>
+<div class="h-10 flex items-center justify-center">29</div>
+<div class="h-10 flex items-center justify-center">30</div>
+<div class="h-10 flex items-center justify-center">31</div>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800 p-4">
+<div class="flex items-center justify-between mb-4">
+<div class="w-9"></div>
+<h3 class="font-semibold text-center text-gray-900 dark:text-white">August 2024</h3>
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center text-sm text-gray-500 dark:text-gray-400">
+<div class="font-medium">S</div><div class="font-medium">M</div><div class="font-medium">T</div><div class="font-medium">W</div><div class="font-medium">T</div><div class="font-medium">F</div><div class="font-medium">S</div>
+<div class="col-start-5 h-10 flex items-center justify-center">1</div>
+<div class="h-10 flex items-center justify-center">2</div>
+<div class="h-10 flex items-center justify-center">3</div>
+<div class="h-10 flex items-center justify-center">4</div>
+<div class="h-10 flex items-center justify-center">5</div>
+<div class="h-10 flex items-center justify-center">6</div>
+<div class="h-10 flex items-center justify-center">7</div>
+<div class="h-10 flex items-center justify-center">8</div>
+<div class="h-10 flex items-center justify-center">9</div>
+<div class="h-10 flex items-center justify-center">10</div>
+<div class="h-10 flex items-center justify-center">11</div>
+<div class="h-10 flex items-center justify-center">12</div>
+<div class="h-10 flex items-center justify-center">13</div>
+<div class="h-10 flex items-center justify-center">14</div>
+<div class="h-10 flex items-center justify-center">15</div>
+<div class="h-10 flex items-center justify-center">16</div>
+<div class="h-10 flex items-center justify-center">17</div>
+<div class="h-10 flex items-center justify-center">18</div>
+<div class="h-10 flex items-center justify-center">19</div>
+<div class="h-10 flex items-center justify-center">20</div>
+<div class="h-10 flex items-center justify-center">21</div>
+<div class="h-10 flex items-center justify-center">22</div>
+<div class="h-10 flex items-center justify-center">23</div>
+<div class="h-10 flex items-center justify-center">24</div>
+<div class="h-10 flex items-center justify-center">25</div>
+<div class="h-10 flex items-center justify-center">26</div>
+<div class="h-10 flex items-center justify-center">27</div>
+<div class="h-10 flex items-center justify-center">28</div>
+<div class="h-10 flex items-center justify-center">29</div>
+<div class="h-10 flex items-center justify-center">30</div>
+<div class="h-10 flex items-center justify-center">31</div>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Upcoming Releases</h3>
+<div class="overflow-x-auto bg-background-light dark:bg-background-dark rounded-xl border border-gray-200 dark:border-gray-800">
+<table class="w-full text-sm text-left">
+<thead class="bg-gray-50 dark:bg-gray-900/50">
+<tr>
+<th class="px-6 py-3 font-medium text-gray-600 dark:text-gray-300" scope="col">Title</th>
+<th class="px-6 py-3 font-medium text-gray-600 dark:text-gray-300" scope="col">Type</th>
+<th class="px-6 py-3 font-medium text-gray-600 dark:text-gray-300" scope="col">Scheduled Date &amp; Time</th>
+<th class="px-6 py-3 font-medium text-gray-600 dark:text-gray-300 text-right" scope="col">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-t border-gray-200 dark:border-gray-800">
+<td class="px-6 py-4 font-medium text-gray-900 dark:text-white">The Future of AI in Education</td>
+<td class="px-6 py-4 text-gray-600 dark:text-gray-400">Video</td>
+<td class="px-6 py-4 text-gray-600 dark:text-gray-400">July 15, 2024, 10:00 AM</td>
+<td class="px-6 py-4 text-right">
+<button class="font-medium text-primary hover:underline">Edit</button>
+</td>
+</tr>
+<tr class="border-t border-gray-200 dark:border-gray-800">
+<td class="px-6 py-4 font-medium text-gray-900 dark:text-white">Live Q&amp;A with Dr. Anya Sharma</td>
+<td class="px-6 py-4 text-gray-600 dark:text-gray-400">Live Stream</td>
+<td class="px-6 py-4 text-gray-600 dark:text-gray-400">July 20, 2024, 2:00 PM</td>
+<td class="px-6 py-4 text-right">
+<button class="font-medium text-primary hover:underline">Edit</button>
+</td>
+</tr>
+<tr class="border-t border-gray-200 dark:border-gray-800">
+<td class="px-6 py-4 font-medium text-gray-900 dark:text-white">Behind the Scenes: Our Latest Documentary</td>
+<td class="px-6 py-4 text-gray-600 dark:text-gray-400">Video</td>
+<td class="px-6 py-4 text-gray-600 dark:text-gray-400">July 25, 2024, 11:30 AM</td>
+<td class="px-6 py-4 text-right">
+<button class="font-medium text-primary hover:underline">Edit</button>
+</td>
+</tr>
+<tr class="border-t border-gray-200 dark:border-gray-800">
+<td class="px-6 py-4 font-medium text-gray-900 dark:text-white">Mastering Data Science: A Beginner's Guide</td>
+<td class="px-6 py-4 text-gray-600 dark:text-gray-400">Video</td>
+<td class="px-6 py-4 text-gray-600 dark:text-gray-400">August 5, 2024, 9:00 AM</td>
+<td class="px-6 py-4 text-right">
+<button class="font-medium text-primary hover:underline">Edit</button>
+</td>
+</tr>
+<tr class="border-t border-gray-200 dark:border-gray-800">
+<td class="px-6 py-4 font-medium text-gray-900 dark:text-white">The Art of Storytelling in Digital Media</td>
+<td class="px-6 py-4 text-gray-600 dark:text-gray-400">Video</td>
+<td class="px-6 py-4 text-gray-600 dark:text-gray-400">August 10, 2024, 1:00 PM</td>
+<td class="px-6 py-4 text-right">
+<button class="font-medium text-primary hover:underline">Edit</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

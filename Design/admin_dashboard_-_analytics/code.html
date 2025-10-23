@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Manrope"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex h-screen">
+<aside class="flex flex-col w-64 bg-background-light dark:bg-background-dark border-r border-gray-200/10 dark:border-white/10">
+<div class="flex items-center gap-2 p-4 border-b border-gray-200/10 dark:border-white/10">
+<span class="material-symbols-outlined text-primary text-3xl"> movie </span>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">StreamCentral</h1>
+</div>
+<nav class="flex flex-col justify-between flex-grow p-4 space-y-2">
+<div class="space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined"> dashboard </span>
+<span class="text-sm font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined"> video_library </span>
+<span class="text-sm font-medium">Content</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded bg-primary/20 dark:bg-primary/30 text-primary" href="#">
+<span class="material-symbols-outlined"> analytics </span>
+<span class="text-sm font-medium">Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined"> settings </span>
+<span class="text-sm font-medium">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined"> help </span>
+<span class="text-sm font-medium">Help</span>
+</a>
+</div>
+<div class="space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined text-red-500">podcasts</span>
+<span class="text-sm font-medium">Go Live</span>
+</a>
+</div>
+</nav>
+</aside>
+<main class="flex-1 overflow-y-auto">
+<div class="p-8">
+<header class="mb-8">
+<h1 class="text-4xl font-bold text-gray-900 dark:text-white">Analytics Dashboard</h1>
+<p class="text-gray-600 dark:text-gray-400 mt-1">Monitor key performance indicators for your live streams and video library.</p>
+</header>
+<section>
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Overview</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="bg-background-light dark:bg-background-dark border border-gray-200/10 dark:border-white/10 rounded-lg p-6">
+<h3 class="text-gray-600 dark:text-gray-400 text-sm font-medium">Total Live Views</h3>
+<p class="text-3xl font-bold text-gray-900 dark:text-white mt-1">12,345</p>
+<p class="text-green-500 text-sm font-medium mt-2">+15%</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark border border-gray-200/10 dark:border-white/10 rounded-lg p-6">
+<h3 class="text-gray-600 dark:text-gray-400 text-sm font-medium">Total Video Views</h3>
+<p class="text-3xl font-bold text-gray-900 dark:text-white mt-1">67,890</p>
+<p class="text-green-500 text-sm font-medium mt-2">+10%</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark border border-gray-200/10 dark:border-white/10 rounded-lg p-6">
+<h3 class="text-gray-600 dark:text-gray-400 text-sm font-medium">Active Users</h3>
+<p class="text-3xl font-bold text-gray-900 dark:text-white mt-1">5,678</p>
+<p class="text-green-500 text-sm font-medium mt-2">+5%</p>
+</div>
+</div>
+</section>
+<section class="mt-8">
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Engagement Metrics</h2>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<div class="bg-background-light dark:bg-background-dark border border-gray-200/10 dark:border-white/10 rounded-lg p-6">
+<h3 class="text-gray-600 dark:text-gray-400 text-sm font-medium">Live Stream Engagement Over Time</h3>
+<div class="flex items-baseline gap-2 mt-1">
+<p class="text-3xl font-bold text-gray-900 dark:text-white">+12%</p>
+<p class="text-green-500 text-sm font-medium">vs Last 30 Days</p>
+</div>
+<div class="mt-4 h-48">
+<svg fill="none" height="100%" preserveAspectRatio="none" viewBox="0 0 472 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V150H0V109Z" fill="url(#paint0_linear)"></path>
+<path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="#0f83bd" stroke-linecap="round" stroke-width="3"></path>
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear" x1="236" x2="236" y1="1" y2="149">
+<stop stop-color="#0f83bd" stop-opacity="0.3"></stop>
+<stop offset="1" stop-color="#0f83bd" stop-opacity="0"></stop>
+</linearGradient>
+</defs>
+</svg>
+</div>
+<div class="flex justify-between text-xs text-gray-500 dark:text-gray-400 mt-2">
+<span>Week 1</span><span>Week 2</span><span>Week 3</span><span>Week 4</span>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark border border-gray-200/10 dark:border-white/10 rounded-lg p-6">
+<h3 class="text-gray-600 dark:text-gray-400 text-sm font-medium">Video Views by Category</h3>
+<div class="flex items-baseline gap-2 mt-1">
+<p class="text-3xl font-bold text-gray-900 dark:text-white">+8%</p>
+<p class="text-green-500 text-sm font-medium">vs Last 30 Days</p>
+</div>
+<div class="mt-4 h-48 flex items-end justify-around gap-4">
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-primary/20 rounded-t h-4/5"></div>
+<span class="text-xs text-gray-500 dark:text-gray-400">Tech</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-primary/20 rounded-t h-3/5"></div>
+<span class="text-xs text-gray-500 dark:text-gray-400">Education</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-primary/20 rounded-t h-3/5"></div>
+<span class="text-xs text-gray-500 dark:text-gray-400">Lifestyle</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-primary/20 rounded-t h-1/2"></div>
+<span class="text-xs text-gray-500 dark:text-gray-400">News</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-8">
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">User Activity</h2>
+<div class="overflow-x-auto bg-background-light dark:bg-background-dark border border-gray-200/10 dark:border-white/10 rounded-lg">
+<table class="w-full text-left text-sm">
+<thead class="bg-gray-50 dark:bg-white/5">
+<tr>
+<th class="px-6 py-3 font-medium text-gray-900 dark:text-white" scope="col">User</th>
+<th class="px-6 py-3 font-medium text-gray-900 dark:text-white" scope="col">Email</th>
+<th class="px-6 py-3 font-medium text-gray-900 dark:text-white" scope="col">Last Active</th>
+<th class="px-6 py-3 font-medium text-gray-900 dark:text-white text-center" scope="col">Videos Watched</th>
+<th class="px-6 py-3 font-medium text-gray-900 dark:text-white text-center" scope="col">Live Streams Attended</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200/10 dark:divide-white/10">
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-gray-900 dark:text-white">Ethan Harper</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400">ethan.harper@email.com</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400">2 days ago</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400 text-center">15</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400 text-center">3</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-gray-900 dark:text-white">Olivia Bennett</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400">olivia.bennett@email.com</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400">1 week ago</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400 text-center">8</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400 text-center">1</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-gray-900 dark:text-white">Noah Carter</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400">noah.carter@email.com</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400">3 days ago</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400 text-center">12</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400 text-center">2</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-gray-900 dark:text-white">Ava Reynolds</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400">ava.reynolds@email.com</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400">1 week ago</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400 text-center">5</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400 text-center">0</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-gray-900 dark:text-white">Liam Foster</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400">liam.foster@email.com</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400">2 days ago</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400 text-center">10</td>
+<td class="px-6 py-4 whitespace-nowrap text-gray-600 dark:text-gray-400 text-center">2</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cookie Preferences Modal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0f83bd",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .switch-toggle:checked {
+            right: 0.125rem;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="fixed inset-0 bg-background-dark/80 flex items-center justify-center p-4">
+<div class="bg-background-light dark:bg-background-dark rounded-xl shadow-2xl w-full max-w-2xl overflow-hidden">
+<div class="p-8 space-y-6">
+<div class="space-y-2">
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white">Cookie Preferences</h2>
+<p class="text-base text-gray-600 dark:text-gray-400">
+                        We use cookies to enhance your experience, analyze site traffic, and personalize content. You can manage your preferences below.
+                    </p>
+</div>
+<div class="space-y-4">
+<div class="p-4 bg-background-light/50 dark:bg-background-dark/50 rounded-lg">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Essential Cookies</h3>
+<span class="text-sm font-medium text-primary">Always Active</span>
+</div>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                            These cookies are necessary for the website to function and cannot be switched off. They are typically set in response to actions made by you, such as setting your privacy preferences, logging in, or filling in forms.
+                        </p>
+</div>
+<div class="p-4 bg-background-light/50 dark:bg-background-dark/50 rounded-lg">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Performance Cookies</h3>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 dark:bg-gray-700 rounded-full peer peer-focus:ring-2 peer-focus:ring-primary/50 dark:peer-focus:ring-primary peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                            These cookies allow us to count visits and traffic sources to measure and improve our site's performance. They help us understand which pages are popular and how visitors move around the site.
+                        </p>
+</div>
+<div class="p-4 bg-background-light/50 dark:bg-background-dark/50 rounded-lg">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Functional Cookies</h3>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 dark:bg-gray-700 rounded-full peer peer-focus:ring-2 peer-focus:ring-primary/50 dark:peer-focus:ring-primary peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                           These cookies enable enhanced functionality and personalization. They may be set by us or third-party providers whose services we have added to our pages.
+                        </p>
+</div>
+<div class="p-4 bg-background-light/50 dark:bg-background-dark/50 rounded-lg">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Marketing Cookies</h3>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 dark:bg-gray-700 rounded-full peer peer-focus:ring-2 peer-focus:ring-primary/50 dark:peer-focus:ring-primary peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">
+                           These cookies may be set through our site by our advertising partners to build a profile of your interests and show you relevant ads on other sites.
+                        </p>
+</div>
+</div>
+</div>
+<div class="px-8 py-4 bg-background-light/50 dark:bg-background-dark/30 border-t border-gray-200 dark:border-gray-700 flex flex-col sm:flex-row-reverse sm:items-center gap-3">
+<button class="w-full sm:w-auto inline-flex justify-center rounded-lg text-sm font-semibold py-2.5 px-4 bg-primary text-white hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary/50 dark:focus:ring-offset-background-dark">
+                    Accept All Cookies
+                </button>
+<button class="w-full sm:w-auto inline-flex justify-center rounded-lg text-sm font-semibold py-2.5 px-4 bg-background-light dark:bg-gray-700 text-gray-900 dark:text-white hover:bg-gray-200 dark:hover:bg-gray-600 border border-gray-300 dark:border-gray-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary/50 dark:focus:ring-offset-background-dark">
+                    Save Preferences
+                </button>
+</div>
+</div>
+</div>
+
+
+</body></html>

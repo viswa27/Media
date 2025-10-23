@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Push Notification Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen">
+<aside class="w-64 bg-white/5 dark:bg-black/5 p-4 flex flex-col justify-between">
+<div>
+<h1 class="text-2xl font-bold text-gray-900 dark:text-white mb-8">Admin</h1>
+<nav class="space-y-2">
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-primary/10 hover:text-primary dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-medium">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-primary/10 hover:text-primary dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">video_library</span>
+<span class="font-medium">Content</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-primary/10 hover:text-primary dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-medium">Users</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">notifications</span>
+<span class="font-medium">Notifications</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-primary/10 hover:text-primary dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-medium">Settings</span>
+</a>
+</nav>
+</div>
+<div class="flex items-center gap-3 p-4">
+<img alt="Admin" class="w-10 h-10 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOdrOJUyc9uVTNnB7772zqblE7zN_AfxKHMj0EPyUvTMbv63QkHBMxvaQuSXEcBbEuNWu5CcrVGbQ_9thks5qVHC_sEyr6d_g-Y6OIzYG-uImR47rJWq3NQCPBdw6auR4v2fzwIEzbKPSFqVC43O_rmzReZSId4Hj6jDgUlrn64c9wLNiK1iotI1t8qqRPHaj4IwC4rm4h1Nv9icb8Uyboc0vSserY-Ngo9Sf1XQPjaThrg6VPAt66jmna4UCZTbISWOb2d4bDZPM"/>
+<div>
+<p class="font-bold text-gray-900 dark:text-white">Admin User</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">admin@media.com</p>
+</div>
+</div>
+</aside>
+<main class="flex-1 p-8">
+<div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2">
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6">Push Notification Management</h2>
+<div class="space-y-6">
+<div>
+<label class="block text-sm font-medium text-gray-600 dark:text-gray-400 mb-2" for="title">Notification Title</label>
+<input class="w-full bg-white/10 dark:bg-black/10 border-gray-300 dark:border-gray-700 rounded-lg px-4 py-3 text-gray-800 dark:text-gray-200 focus:ring-primary focus:border-primary" id="title" placeholder="Enter notification title" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-600 dark:text-gray-400 mb-2" for="message">Message Body</label>
+<textarea class="w-full bg-white/10 dark:bg-black/10 border-gray-300 dark:border-gray-700 rounded-lg px-4 py-3 text-gray-800 dark:text-gray-200 focus:ring-primary focus:border-primary" id="message" placeholder="Enter message body" rows="4"></textarea>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-600 dark:text-gray-400 mb-2" for="audience">Target Audience</label>
+<select class="w-full bg-white/10 dark:bg-black/10 border-gray-300 dark:border-gray-700 rounded-lg px-4 py-3 text-gray-800 dark:text-gray-200 focus:ring-primary focus:border-primary" id="audience">
+<option>All Users</option>
+<option>Subscribers</option>
+<option>New Users (Last 7 Days)</option>
+<option>Inactive Users (30+ Days)</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-600 dark:text-gray-400 mb-2" for="scheduling">Scheduling</label>
+<select class="w-full bg-white/10 dark:bg-black/10 border-gray-300 dark:border-gray-700 rounded-lg px-4 py-3 text-gray-800 dark:text-gray-200 focus:ring-primary focus:border-primary" id="scheduling">
+<option>Send Now</option>
+<option>Schedule for Later</option>
+</select>
+</div>
+</div>
+<div class="flex justify-end gap-4 pt-4">
+<button class="px-6 py-2 rounded-lg text-sm font-semibold bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 hover:bg-gray-300 dark:hover:bg-gray-600">Cancel</button>
+<button class="px-6 py-2 rounded-lg text-sm font-semibold bg-primary text-white hover:bg-primary/90">Send Notification</button>
+</div>
+</div>
+</div>
+<div class="lg:col-span-1">
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-6">Notification Preview</h3>
+<div class="bg-background-light dark:bg-background-dark p-4 rounded-xl shadow-lg border border-gray-200 dark:border-gray-800">
+<div class="flex items-start gap-4">
+<div class="bg-primary/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">notifications</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center">
+<p class="font-bold text-gray-900 dark:text-white">Your App Name</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">now</p>
+</div>
+<p class="font-semibold text-gray-800 dark:text-gray-200 mt-1">Notification Title</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">This is a preview of how the notification will appear to users.</p>
+</div>
+</div>
+<div class="mt-4 h-32 bg-cover bg-center rounded-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDMhS32BXd0N1kDx41t3o5BPriw0n4qpEFtZWbQvJG7MRpmF6-KwjE9lm2EhHekmwQRFuCehG3cXV4X2SBx_dJrVi8oLIkt8cMCAsPHmNHWT8zIb5SPsIhHQrnKamOf5Q6shI4_ZQNF6ZWLz9GjkO32cbs0mipgVpvAGByhdO-7Lp9VAHnyK-c3WX6FP0vCBoWpZ9Y_va1akfKMd9QJUy-Gf_fP0Q850szWl1dWHcr1irur2P_SFoEqLcSuInDguPRCasFLONt3huk");'></div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+
+</body></html>

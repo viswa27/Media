@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Spline+Sans%3Awght%40400%3B500%3B700" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Spline Sans"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-gray-200/50 dark:border-gray-700/50 px-10 py-3">
+<div class="flex items-center gap-4 text-gray-900 dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold">Streamline</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-center gap-8">
+<a class="text-sm font-medium hover:text-primary" href="#">Home</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Live</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Videos</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Series</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Categories</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="flex gap-2">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-gray-200/50 dark:bg-gray-800/50 hover:bg-primary/20 text-gray-600 dark:text-gray-300 hover:text-primary">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</button>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-gray-200/50 dark:bg-gray-800/50 hover:bg-primary/20 text-gray-600 dark:text-gray-300 hover:text-primary">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M184,32H72A16,16,0,0,0,56,48V224a8,8,0,0,0,12.24,6.78L128,193.43l59.77,37.35A8,8,0,0,0,200,224V48A16,16,0,0,0,184,32Zm0,177.57-51.77-32.35a8,8,0,0,0-8.48,0L72,209.57V48H184Z"></path>
+</svg>
+</button>
+</div>
+<div class="aspect-square size-10 rounded-full bg-cover bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDN2eW7BLYmAh1p7xJJm6_Ac069LetuJujXIJq0N4I2t9q8mW3Kt8MtuGgPpWDTkpH1R98B-7er7i-sPxa9JrR_J4KuczsAl3-lNcfbo472RI0rWpcYnkk1GOf1NClpNyxYhVQ0JJiGIJa29LoliOXmc3faT7ckMmnvyXqD-8P84lpiihmHnmp72m1dIq1hOfAM3vEAjUvHZjzR4zJS099YbeHHxOQLGis6ZrV17UzHb1OJl5Z42PjUXLvP3_Z4nkgitVFlq6FFTu4");'></div>
+</div>
+</header>
+<main class="flex-1 px-4 py-8 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-5xl">
+<div class="flex flex-col items-center gap-6 py-8">
+<div class="aspect-square w-32 rounded-full bg-cover bg-center bg-no-repeat ring-4 ring-primary/50" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD42RFJymRImRV-J9IvGIGL8wwYtF_aHXMqVabiXjtOi3HahM-yUWJf0wdhJdGC4WQNtzpxw0SsdGnDpPynZcZRRQ64Inrh6JdTfAFvHOnFXLR-X_tDCMqeC-NK5kaXPhwbsdWT5xvm9yzaLeNdjvN137PKGNvX7vKyx7xAUWlPDEqRKF9oWwsygRR5eN_hS2W43mR_984ImqmgPfd9-yMJhUQfLVzIXEjlaTH8YHWpyu3iRcLl8n8wTa28agq0q4cwzykFkgE-dyU");'></div>
+<div class="text-center">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white">Sophia Bennett</h1>
+<p class="text-base text-gray-500 dark:text-gray-400">Premium Member</p>
+</div>
+<button class="flex h-10 cursor-pointer items-center justify-center rounded bg-primary px-6 text-sm font-bold text-white transition-colors hover:bg-primary/90">
+<span>Edit Profile</span>
+</button>
+</div>
+<div class="border-b border-gray-200/80 dark:border-gray-700/80">
+<nav aria-label="Tabs" class="-mb-px flex justify-center space-x-8">
+<a class="border-transparent text-gray-500 dark:text-gray-400 hover:border-gray-300 dark:hover:border-gray-600 hover:text-gray-700 dark:hover:text-gray-200 whitespace-nowrap border-b-2 py-4 px-1 text-sm font-medium" href="#"> Profile </a>
+<a aria-current="page" class="border-primary text-primary whitespace-nowrap border-b-2 py-4 px-1 text-sm font-medium" href="#"> Password &amp; Security </a>
+<a class="border-transparent text-gray-500 dark:text-gray-400 hover:border-gray-300 dark:hover:border-gray-600 hover:text-gray-700 dark:hover:text-gray-200 whitespace-nowrap border-b-2 py-4 px-1 text-sm font-medium" href="#"> Watch History </a>
+</nav>
+</div>
+<div class="py-12">
+<div class="mx-auto max-w-3xl">
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white sm:text-3xl">Password &amp; Security</h2>
+<p class="mt-2 text-sm text-gray-500 dark:text-gray-400">Manage your password, enable two-factor authentication, and view your active sessions.</p>
+<div class="mt-8 space-y-8">
+<div class="rounded-lg border border-gray-200/80 bg-white dark:border-gray-700/80 dark:bg-gray-800/20">
+<div class="p-6">
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white">Change Password</h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">It's a good idea to use a strong password that you're not using elsewhere.</p>
+</div>
+<div class="border-t border-gray-200/80 p-6 dark:border-gray-700/80">
+<form class="space-y-4">
+<div>
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300" for="current-password">Current Password</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 bg-gray-50 text-gray-900 shadow-sm focus:border-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:placeholder-gray-400 sm:text-sm" id="current-password" type="password"/>
+</div>
+<div>
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300" for="new-password">New Password</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 bg-gray-50 text-gray-900 shadow-sm focus:border-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:placeholder-gray-400 sm:text-sm" id="new-password" type="password"/>
+</div>
+<div>
+<label class="text-sm font-medium text-gray-700 dark:text-gray-300" for="confirm-password">Confirm New Password</label>
+<input class="mt-1 block w-full rounded-md border-gray-300 bg-gray-50 text-gray-900 shadow-sm focus:border-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:placeholder-gray-400 sm:text-sm" id="confirm-password" type="password"/>
+</div>
+</form>
+</div>
+<div class="flex justify-end gap-3 rounded-b-lg bg-gray-50 p-4 dark:bg-gray-800/50">
+<button class="flex h-10 cursor-pointer items-center justify-center rounded-md border border-gray-300 bg-white px-4 text-sm font-medium text-gray-700 shadow-sm hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-700 dark:text-gray-300 dark:hover:bg-gray-600">Cancel</button>
+<button class="flex h-10 cursor-pointer items-center justify-center rounded-md bg-primary px-4 text-sm font-bold text-white transition-colors hover:bg-primary/90">Save Changes</button>
+</div>
+</div>
+<div class="rounded-lg border border-gray-200/80 bg-white dark:border-gray-700/80 dark:bg-gray-800/20">
+<div class="p-6">
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white">Two-Factor Authentication</h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Add an extra layer of security to your account by enabling 2FA.</p>
+</div>
+<div class="border-t border-gray-200/80 p-6 dark:border-gray-700/80">
+<div class="flex items-center justify-between">
+<div>
+<p class="text-sm font-medium text-gray-900 dark:text-white">Authenticator App</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Use an app like Google Authenticator or Authy.</p>
+</div>
+<button class="flex h-9 cursor-pointer items-center justify-center rounded-md bg-primary px-4 text-sm font-bold text-white transition-colors hover:bg-primary/90">Set Up</button>
+</div>
+<div class="mt-4 flex items-center justify-between border-t border-gray-200/80 pt-4 dark:border-gray-700/80">
+<div>
+<p class="text-sm font-medium text-gray-900 dark:text-white">SMS/Text Message</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Receive a code via text message.</p>
+</div>
+<button class="flex h-9 cursor-pointer items-center justify-center rounded-md bg-gray-200 px-4 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-300 dark:hover:bg-gray-600">Set Up</button>
+</div>
+</div>
+</div>
+<div class="rounded-lg border border-gray-200/80 bg-white dark:border-gray-700/80 dark:bg-gray-800/20">
+<div class="p-6">
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white">Active Login Sessions</h3>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">This is a list of devices that have logged into your account. Revoke any sessions that you do not recognize.</p>
+</div>
+<div class="divide-y divide-gray-200/80 dark:divide-gray-700/80">
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-3xl text-gray-500 dark:text-gray-400">desktop_windows</span>
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Chrome on Windows</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">San Francisco, CA - <span class="text-green-500">Active now</span></p>
+</div>
+</div>
+<button class="text-sm font-medium text-primary hover:underline">Revoke</button>
+</div>
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-3xl text-gray-500 dark:text-gray-400">phone_iphone</span>
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Safari on iPhone</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">New York, NY - 2 days ago</p>
+</div>
+</div>
+<button class="text-sm font-medium text-primary hover:underline">Revoke</button>
+</div>
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-3xl text-gray-500 dark:text-gray-400">tablet_mac</span>
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Chrome on iPad</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">London, UK - 1 week ago</p>
+</div>
+</div>
+<button class="text-sm font-medium text-primary hover:underline">Revoke</button>
+</div>
+</div>
+<div class="flex justify-end gap-3 rounded-b-lg bg-gray-50 p-4 dark:bg-gray-800/50">
+<button class="flex h-10 cursor-pointer items-center justify-center rounded-md border border-red-500/50 bg-transparent px-4 text-sm font-medium text-red-500 shadow-sm hover:bg-red-500/10">Sign out from all devices</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

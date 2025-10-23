@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Feedback Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              "display": ["Inter"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex h-screen">
+<aside class="w-64 bg-white/5 dark:bg-black/10 p-6 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-10">
+<div class="w-8 h-8 bg-primary rounded-full"></div>
+<span class="text-xl font-bold text-gray-900 dark:text-white">Admin Panel</span>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">video_library</span>
+<span>Content</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">group</span>
+<span>Users</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary" href="#">
+<span class="material-symbols-outlined">campaign</span>
+<span>Feedback</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+</div>
+<div>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<main class="flex-1 p-8 overflow-y-auto">
+<header class="mb-8">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white">User Feedback Management</h1>
+</header>
+<div class="mb-6">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500">search</span>
+<input class="w-full pl-10 pr-4 py-2 rounded-lg bg-white/10 dark:bg-black/20 border border-gray-200 dark:border-gray-700 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition" placeholder="Search feedback by user, type, or message..." type="text"/>
+</div>
+</div>
+<div class="mb-6 border-b border-gray-200 dark:border-gray-700">
+<nav class="flex gap-6 -mb-px">
+<a class="px-1 py-3 border-b-2 border-primary text-primary font-semibold" href="#">All Feedback</a>
+<a class="px-1 py-3 border-b-2 border-transparent text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary hover:border-primary/50" href="#">Suggestions</a>
+<a class="px-1 py-3 border-b-2 border-transparent text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary hover:border-primary/50" href="#">Bug Reports</a>
+<a class="px-1 py-3 border-b-2 border-transparent text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary hover:border-primary/50" href="#">Inquiries</a>
+</nav>
+</div>
+<div class="bg-white/5 dark:bg-black/10 rounded-xl overflow-hidden">
+<table class="w-full text-left">
+<thead class="bg-white/5 dark:bg-black/10">
+<tr>
+<th class="p-4 font-semibold text-gray-600 dark:text-gray-400">User</th>
+<th class="p-4 font-semibold text-gray-600 dark:text-gray-400">Type</th>
+<th class="p-4 font-semibold text-gray-600 dark:text-gray-400">Message</th>
+<th class="p-4 font-semibold text-gray-600 dark:text-gray-400">Status</th>
+<th class="p-4 font-semibold text-gray-600 dark:text-gray-400">Timestamp</th>
+<th class="p-4 font-semibold text-gray-600 dark:text-gray-400">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200 dark:divide-gray-800">
+<tr class="hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors">
+<td class="p-4 whitespace-nowrap">
+<div class="flex items-center gap-3">
+<img alt="Liam Carter" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPG6BgPuqBM3U9GASzxW-RBebM6QS3AwGM09rHqD-4wOewPXucuxKulfM7VPpY9gY_Q8JJyezI8Zx1m58sXkE_JIr5YTLmD55CRVs2e4qK3U_IX0Rx0vvhx2fUCkBDPd4ze8NbQ-0sprZ4YwO6CotvYRy65Vs2z32xfA-_JIyiykov_y3pYCOhsD9wKJcH2FxmORs9BEZr4TRiVXvrJs1XWWEl3Ih37CbF2l3EfoAfZkd4TWCrO4YtPiPhIN1IOMIFMbPBX5qQi24"/>
+<span class="font-medium text-gray-900 dark:text-white">Liam Carter</span>
+</div>
+</td>
+<td class="p-4 whitespace-nowrap"><span class="px-2 py-1 text-sm rounded-full bg-blue-100 dark:bg-blue-900/50 text-blue-800 dark:text-blue-300">Suggestion</span></td>
+<td class="p-4 max-w-sm truncate text-gray-600 dark:text-gray-400">Implement a dark mode option for the website.</td>
+<td class="p-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 text-xs rounded-full bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200"><span class="w-2 h-2 rounded-full bg-gray-400"></span> New</span></td>
+<td class="p-4 whitespace-nowrap text-gray-500 dark:text-gray-400">2024-01-15 10:30 AM</td>
+<td class="p-4 whitespace-nowrap">
+<button class="text-primary hover:underline">View</button>
+</td>
+</tr>
+<tr class="hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors">
+<td class="p-4 whitespace-nowrap">
+<div class="flex items-center gap-3">
+<img alt="Olivia Bennett" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0deGhHV_CCu4AA9htZhBMoR4e12IgRjRo6SKjWINBUWKER1D4UCUjrd3DvNBVVJeugno1do3-DsY3FkidX4eJ7JNjm0aok5Y7useYFkCcELBkI-Xw15UZRtsFOp50FITBTLOtoCcy6OIHNbr6PgBU0OsLT8FeHHkUQ6ih76vHf82ufukGU45G2_6SDIwI-fxK6A7U5eO87bJ3KRGYeZ0M5sVk3L9QlKr7hyy4dc5Ok9xEywSQvT13GRoRTFRfm_dm0RbZHT1eVrg"/>
+<span class="font-medium text-gray-900 dark:text-white">Olivia Bennett</span>
+</div>
+</td>
+<td class="p-4 whitespace-nowrap"><span class="px-2 py-1 text-sm rounded-full bg-red-100 dark:bg-red-900/50 text-red-800 dark:text-red-300">Bug Report</span></td>
+<td class="p-4 max-w-sm truncate text-gray-600 dark:text-gray-400">Video playback stops unexpectedly at the 20-minute mark.</td>
+<td class="p-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 text-xs rounded-full bg-yellow-100 dark:bg-yellow-900/50 text-yellow-800 dark:text-yellow-300"><span class="w-2 h-2 rounded-full bg-yellow-400 animate-pulse"></span> In Progress</span></td>
+<td class="p-4 whitespace-nowrap text-gray-500 dark:text-gray-400">2024-01-14 03:45 PM</td>
+<td class="p-4 whitespace-nowrap">
+<button class="text-primary hover:underline">View</button>
+</td>
+</tr>
+<tr class="hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors">
+<td class="p-4 whitespace-nowrap">
+<div class="flex items-center gap-3">
+<img alt="Ethan Harper" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrzPAzsLrV9eUSqSIKSO_51KdTf5h2zxAtlK5Tw-YaMg9DIWjA_mfWx9eVf2D3i5_LmQcEqzIsw9N1ICR-oIX8iC5xArRkuzltr_HyhIFHRcLEpuXb72iLkjuqzPH_csk8K2eBQe695Ds6KMNeZZl5ELW8G-3zQ0VxVuyrleojN_exJAcRyIoVfyqOWDf1laur1fw5APgXP1ItBrI101U24vapUo1r_raCENhoMNFY38c1VQQA2es1-0lUiHj0RGRpdet3nlGOxAo"/>
+<span class="font-medium text-gray-900 dark:text-white">Ethan Harper</span>
+</div>
+</td>
+<td class="p-4 whitespace-nowrap"><span class="px-2 py-1 text-sm rounded-full bg-green-100 dark:bg-green-900/50 text-green-800 dark:text-green-300">Inquiry</span></td>
+<td class="p-4 max-w-sm truncate text-gray-600 dark:text-gray-400">How can I download videos for offline viewing?</td>
+<td class="p-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 text-xs rounded-full bg-green-100 dark:bg-green-900/50 text-green-800 dark:text-green-300"><span class="w-2 h-2 rounded-full bg-green-500"></span> Resolved</span></td>
+<td class="p-4 whitespace-nowrap text-gray-500 dark:text-gray-400">2024-01-13 09:15 AM</td>
+<td class="p-4 whitespace-nowrap">
+<button class="text-primary hover:underline">View</button>
+</td>
+</tr>
+<tr class="hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors">
+<td class="p-4 whitespace-nowrap">
+<div class="flex items-center gap-3">
+<img alt="Sophia Evans" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaBiZw54aIJXxTnl3wQqPElDmGZSdJgXLFD9zweh_vliTiUEc3GjdIA7WFjiWQo52lgyk-xYVT9gKT-yxm6YRzsmorpqnMxJm9oj76Q-sRB6kfAyi0XsTOeJ2GOGYdNUc8CeJbQqu_gQDDmegAjA-Dc9_qCGYaJp4WWccvAJBOc6vz6gJfdLJkXi8WbHu3Ki29lF25pbQFDESG9d1C8I-h5cnGL3SkdqSOyvPuiKyB1x_6EYEpFsH5He9QxLzKe6NWGPCtMQJbv6A"/>
+<span class="font-medium text-gray-900 dark:text-white">Sophia Evans</span>
+</div>
+</td>
+<td class="p-4 whitespace-nowrap"><span class="px-2 py-1 text-sm rounded-full bg-blue-100 dark:bg-blue-900/50 text-blue-800 dark:text-blue-300">Suggestion</span></td>
+<td class="p-4 max-w-sm truncate text-gray-600 dark:text-gray-400">Add subtitles to all archived videos.</td>
+<td class="p-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 text-xs rounded-full bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200"><span class="w-2 h-2 rounded-full bg-gray-400"></span> New</span></td>
+<td class="p-4 whitespace-nowrap text-gray-500 dark:text-gray-400">2024-01-12 01:20 PM</td>
+<td class="p-4 whitespace-nowrap">
+<button class="text-primary hover:underline">View</button>
+</td>
+</tr>
+<tr class="hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors">
+<td class="p-4 whitespace-nowrap">
+<div class="flex items-center gap-3">
+<img alt="Noah Foster" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALvH5-JAMbXT96fqhJmBrv02Ox97_NB3hx_zXrp_ecL8rns2dCx66VXgUQc4kwy-hQZyN-dZD1xTc6ddLh70OA35F3q9dkx9kUqIsUE4youvKyfEPaONlRPCZP0VvlynJeaPkQpjXGYulroDL5zQgaXduJp_GPiaqTxPGsPScJRhHJZ134yOG0tOMkky01vwmGLeHKrEZi3beq7kkTH8kbx8B7hbXLicMCHq3iiz_7ULaoUmSe10d4xFwCujoKqvE_UmggAU5tnrA"/>
+<span class="font-medium text-gray-900 dark:text-white">Noah Foster</span>
+</div>
+</td>
+<td class="p-4 whitespace-nowrap"><span class="px-2 py-1 text-sm rounded-full bg-red-100 dark:bg-red-900/50 text-red-800 dark:text-red-300">Bug Report</span></td>
+<td class="p-4 max-w-sm truncate text-gray-600 dark:text-gray-400">The search function returns irrelevant results.</td>
+<td class="p-4 whitespace-nowrap"><span class="inline-flex items-center gap-1.5 px-2 py-0.5 text-xs rounded-full bg-yellow-100 dark:bg-yellow-900/50 text-yellow-800 dark:text-yellow-300"><span class="w-2 h-2 rounded-full bg-yellow-400 animate-pulse"></span> In Progress</span></td>
+<td class="p-4 whitespace-nowrap text-gray-500 dark:text-gray-400">2024-01-11 05:50 PM</td>
+<td class="p-4 whitespace-nowrap">
+<button class="text-primary hover:underline">View</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="video-container">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/uR2vU5AxZMk?si=1UGXL1Vbc3WkJApR&amp;controls=0&modestbranding=1&rel=0&showinfo=0&playsinline=1&enablejsapi=1&playlist=uR2vU5AxZMk&iv_load_policy=3&cc_load_policy=0&fs=0&disablekb=1&autohide=1&wmode=opaque" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div class="overlay-top-left"></div>
+        <div class="overlay-top-right"></div>
+        <div class="overlay-bottom-right"></div>
+    </div>
+    
+    <style>
+        body {
+            background-color: #000;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .video-container {
+            position: relative;
+            display: inline-block;
+            width: 560px;
+            height: 315px;
+        }
+        
+        .overlay-top-left {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            width: 200px;
+            height: 30px;
+            background-color: #000;
+            z-index: 10;
+        }
+        
+        .overlay-top-right {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            width: 120px;
+            height: 30px;
+            background-color: #000;
+            z-index: 10;
+        }
+        
+        .overlay-bottom-right {
+            position: absolute;
+            bottom: 8px;
+            right: 8px;
+            width: 80px;
+            height: 20px;
+            background-color: #000;
+            z-index: 10;
+        }
+        
+        iframe {
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</body>
+</html>

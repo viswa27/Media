@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>2FA Setup - Method Selection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0f83bd",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Spline Sans"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-gray-200/50 dark:border-gray-700/50 px-10 py-4">
+<div class="flex items-center gap-3">
+<div class="h-8 w-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold text-gray-900 dark:text-white">Streamr</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Live</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Series</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Library</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Community</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="rounded-full p-2 text-gray-600 dark:text-gray-300 hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">
+            notifications
+          </span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbFiyM2sGiQeDHgm3MG-NQ-L2ceJvediEkmYsiMe39AYbbHKU7ek_du9h4I3n8TCFSwjTZR2ogpkY88M3usARJgMEyc_lBnzkQ1kjPzhZl8VavtGLNJYeql87MoHL9QAB7EhzoIs11gqklK1JxipgvO9NPzHPd1gna8-yH-QKf9r0B9ZwGB9u2MbkfsbUKIgFcF1YHpiwo9teCaUAxK7NDIPfmGTQVaZrZ68Pd1CbI3d5V4yGYdUm1kZK6nJyCI9tJC9gYgjs8lSA");'></div>
+</div>
+</header>
+<main class="flex flex-1 items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-md space-y-8">
+<div>
+<h2 class="text-center text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Set up two-factor authentication</h2>
+<p class="mt-2 text-center text-sm text-gray-600 dark:text-gray-400">
+            Choose a method to receive verification codes.
+          </p>
+</div>
+<div class="space-y-4">
+<label class="group relative flex cursor-pointer items-start space-x-4 rounded-lg border border-gray-300 dark:border-gray-700 p-4 transition-all hover:border-primary/70 dark:hover:border-primary/70 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary/50">
+<input checked="" class="h-4 w-4 shrink-0 mt-0.5 accent-primary focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark" name="auth_method" type="radio"/>
+<div class="flex flex-col">
+<span class="text-sm font-medium text-gray-900 dark:text-white">Authenticator App</span>
+<span class="text-sm text-gray-500 dark:text-gray-400">Use an app like Google Authenticator or Authy to generate security codes.</span>
+</div>
+</label>
+<label class="group relative flex cursor-pointer items-start space-x-4 rounded-lg border border-gray-300 dark:border-gray-700 p-4 transition-all hover:border-primary/70 dark:hover:border-primary/70 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary/50">
+<input class="h-4 w-4 shrink-0 mt-0.5 accent-primary focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark" name="auth_method" type="radio"/>
+<div class="flex flex-col">
+<span class="text-sm font-medium text-gray-900 dark:text-white">SMS Text Message</span>
+<span class="text-sm text-gray-500 dark:text-gray-400">We'll send a verification code to your phone via SMS.</span>
+</div>
+</label>
+</div>
+<div class="flex justify-end">
+<button class="flex w-full justify-center rounded-lg bg-primary py-2 px-4 text-sm font-semibold text-white shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors" type="submit">
+            Continue
+          </button>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

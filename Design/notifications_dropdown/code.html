@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notifications Dropdown</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              "display": ["Inter"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex items-center justify-center min-h-screen">
+<div class="w-full max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-xl rounded-lg">
+<div class="p-4 border-b border-background-light/10 dark:border-background-dark/10 flex justify-between items-center">
+<h1 class="text-lg font-bold text-gray-800 dark:text-gray-200">Notifications</h1>
+<button class="text-primary text-sm font-semibold hover:underline">Mark all as read</button>
+</div>
+<div class="divide-y divide-gray-200/50 dark:divide-gray-700/50">
+<a class="flex items-start gap-4 p-4 hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors duration-200" href="#">
+<img alt="Tech Explorers thumbnail" class="w-10 h-10 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwKJrJdKvxII5JzmackxEL-5ZNq5t0n6uLrblftUpeFJsjljfRW5xUlfc4w4HQPQWySr-Uv5QqOi0nO8H7VHF--XY3FeChdyeXtldR1LzFyawf-kh9GwF26ubTXvy5ngI7cssofjWgjGi31HvU7mRJIL_DVBw3z9xHX5qAwbtvq8NlnW5ySB1BUsgD9Y0BtW-oQvGnoTlCCX2UuuSqhAiQcnPrOzaZ3QkQILSLJAVRWUKSNGh3qMaUWoUuP9KLOjTXZCGDi-HJkBE"/>
+<div class="flex-1">
+<p class="text-gray-800 dark:text-gray-200 text-sm">New video from <span class="font-semibold">Tech Explorers</span>: 'The Future of AI in Education'</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs mt-1">10m ago</p>
+</div>
+<div class="w-2 h-2 rounded-full bg-primary mt-1"></div>
+</a>
+<a class="flex items-start gap-4 p-4 hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors duration-200" href="#">
+<img alt="Alex Carter avatar" class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASYUWxxqdEgDfghxxV6GyjEFHgxYdBOokiBZm9nccX7CkVs7xkK5x-bs7Ow_7gG6fMr-tJ14wwNIqgIp_0_rwcY8owljxmDejE5SjZVFEkvFTXB9xk-1m9xk7mVRtKb-2ObZqPNiGyMeFOmdvIa3Nt1Qd6yCxTBuL7RK4Fy-0CJC018R9FbyC73YXx6WqfvnQcJCVEDdlfscgJHJLmeisAlnvmOonOn35cgQ30H7gZCv_aktxPySh5atFNqPlJ-Gl8Zw0blKFKLx4"/>
+<div class="flex-1">
+<p class="text-gray-800 dark:text-gray-200 text-sm">Reply from <span class="font-semibold">Alex Carter</span> on your comment in 'The History of Space Exploration'</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs mt-1">30m ago</p>
+</div>
+<div class="w-2 h-2 rounded-full bg-primary mt-1"></div>
+</a>
+<a class="flex items-start gap-4 p-4 hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors duration-200" href="#">
+<div class="w-10 h-10 flex-shrink-0 rounded-lg bg-primary/10 dark:bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">security</span>
+</div>
+<div class="flex-1">
+<p class="text-gray-800 dark:text-gray-200 text-sm">Account update: Password changed successfully</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs mt-1">1h ago</p>
+</div>
+</a>
+<a class="flex items-start gap-4 p-4 hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors duration-200" href="#">
+<img alt="Science Today thumbnail" class="w-10 h-10 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlJ3Itgf5Mwjy2hQdXUaq1lmhANz-nnqvyI9skTllbae2r4GoWwwJmU04qaiig30TKKlCE66YhIhErswbTqTYzsCDRPGkjZgaDlSnHhExyO2UVHMEaBDsMKkwfT7p6JzT3MM8_DauVP-ysXhQNrXwtKHRvj9_Od-6bfqK2u0FbEW5LINqWKZXKR_ivtriKKjb8rM0N3-XESnBKV0a07qLwaj2YGzCk6muB3C6TBJBQR3Umm19-JhJCY5F8JbMwS6_jPUxZ3CN8lmM"/>
+<div class="flex-1">
+<p class="text-gray-800 dark:text-gray-200 text-sm">New video from <span class="font-semibold">Science Today</span>: 'The Science of Sleep'</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs mt-1">2h ago</p>
+</div>
+</a>
+<a class="flex items-start gap-4 p-4 hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors duration-200" href="#">
+<img alt="Jordan Lee avatar" class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU5GaIuuQB_0jCDf2zpq84q62luyAGKCKT2_5AuoF6dExyRDWOg7CiZJIQ5WbuylB7hJ6K5hMZWiLfrGo6QDRYqCLX677BAyFAy0E4IeY-YCzi9iv4VpT0Tld8rDiNe_0P7wD5DXoyeHl2gP1TSkb_kyg27Nz2mYLs9pk6arVoUBnGxAn7BkP2n3SFOAR5YZG1daQ7qWplykT68mzn7WrgcdeeEkkTYKpjAOIIWKYTyHUP6G9ti9f2syXCDin2jaRRDVr7kaHX1P0"/>
+<div class="flex-1">
+<p class="text-gray-800 dark:text-gray-200 text-sm">Reply from <span class="font-semibold">Jordan Lee</span> on your comment in 'The Art of Photography'</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs mt-1">3h ago</p>
+</div>
+</a>
+</div>
+<div class="p-2 text-center">
+<button class="w-full text-sm py-2 px-4 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary hover:bg-primary/20 dark:hover:bg-primary/30 font-semibold transition-colors duration-200">View all notifications</button>
+</div>
+</div>
+</div>
+
+
+</body></html>

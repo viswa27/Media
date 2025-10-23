@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-background-light-dark/20 dark:border-background-dark-light/20 px-10 py-3">
+<div class="flex items-center gap-4 text-gray-800 dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold text-gray-800 dark:text-white">Streamline</h2>
+</div>
+<div class="flex flex-1 items-center justify-end gap-4">
+<nav class="hidden items-center gap-6 md:flex">
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Home</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Content</a>
+<a class="text-sm font-medium text-primary" href="#">Analytics</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Monetization</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Community</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex size-10 items-center justify-center rounded-full bg-background-light hover:bg-primary/10 dark:bg-background-dark dark:hover:bg-primary/20">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300"> notifications </span>
+</button>
+<div class="size-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDyD7JL9t40nO024c_f1PlGpvgI7-1FOSfUba5W47SOSb5qZqtc2hlEAIgHRj6PTwG2WwDIVbf8QUgBhbePIOaIkjKH5wSbBLyr_UUIz5HepFrUhl9z2omYHQe7gJ1pGn2WfQ5sW4NU7oa_1kzj4Y9YxxWvxHzGnKawSKiz1kiZVCjrpQw5mvR4wZfd1G7ZNlkzIfCmbQEEwBaxN6VhqXkcmRHwGvUJolhRxJu-sir-XqEJnI6abY0cqU0tPwAlnnviIbKOLhUjg8k");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1 px-4 py-8 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-7xl">
+<div class="mb-8">
+<h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Content Analytics</h1>
+<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">Analyze content performance based on categories and tags.</p>
+</div>
+<div class="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+<div class="relative flex-1">
+<span class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500"> search </span>
+<input class="w-full rounded border-gray-300 bg-background-light py-2 pl-10 pr-4 text-sm text-gray-900 focus:border-primary focus:ring-primary dark:border-gray-700 dark:bg-background-dark/50 dark:text-white dark:placeholder-gray-500" placeholder="Search categories or tags"/>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex h-10 flex-1 items-center justify-center rounded-lg bg-background-light p-1 dark:bg-background-dark/50">
+<label class="flex h-full flex-grow cursor-pointer items-center justify-center overflow-hidden rounded px-3 text-sm font-medium text-gray-500 transition-colors has-[:checked]:bg-primary has-[:checked]:text-white dark:text-gray-400">
+<span class="truncate">Categories</span>
+<input checked="" class="sr-only" name="view-toggle" type="radio" value="Categories"/>
+</label>
+<label class="flex h-full flex-grow cursor-pointer items-center justify-center overflow-hidden rounded px-3 text-sm font-medium text-gray-500 transition-colors has-[:checked]:bg-primary has-[:checked]:text-white dark:text-gray-400">
+<span class="truncate">Tags</span>
+<input class="sr-only" name="view-toggle" type="radio" value="Tags"/>
+</label>
+</div>
+<div class="relative">
+<select class="w-full appearance-none rounded border-gray-300 bg-background-light py-2 pl-3 pr-8 text-sm text-gray-900 focus:border-primary focus:ring-primary dark:border-gray-700 dark:bg-background-dark/50 dark:text-white">
+<option>Last 30 Days</option>
+<option>Last 90 Days</option>
+<option>All Time</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500"> expand_more </span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+<div class="flex flex-col gap-4 rounded-lg border border-gray-200 bg-background-light p-6 dark:border-gray-800 dark:bg-background-dark/50">
+<h3 class="text-base font-medium text-gray-900 dark:text-white">Total Views by Category</h3>
+<p class="text-4xl font-bold tracking-tight text-gray-900 dark:text-white">12,345</p>
+<div class="flex items-center gap-2 text-sm">
+<p class="text-gray-500 dark:text-gray-400">Last 30 Days</p>
+<p class="flex items-center font-medium text-green-500">
+<span class="material-symbols-outlined text-base">arrow_upward</span>
+                    +15%
+                  </p>
+</div>
+<div class="grid h-48 grid-flow-col items-end justify-items-center gap-4 px-3 pt-4">
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary/20 dark:bg-primary/30" style="height: 50%;"></div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Tech</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary/20 dark:bg-primary/30" style="height: 20%;"></div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Science</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary" style="height: 80%;"></div>
+<p class="text-xs font-medium text-primary">Education</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary/20 dark:bg-primary/30" style="height: 80%;"></div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Lifestyle</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary/20 dark:bg-primary/30" style="height: 20%;"></div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">News</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary/20 dark:bg-primary/30" style="height: 60%;"></div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Ent.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-lg border border-gray-200 bg-background-light p-6 dark:border-gray-800 dark:bg-background-dark/50">
+<h3 class="text-base font-medium text-gray-900 dark:text-white">Average Watch Time</h3>
+<p class="text-4xl font-bold tracking-tight text-gray-900 dark:text-white">05:30</p>
+<div class="flex items-center gap-2 text-sm">
+<p class="text-gray-500 dark:text-gray-400">Last 30 Days</p>
+<p class="flex items-center font-medium text-red-500">
+<span class="material-symbols-outlined text-base">arrow_downward</span>
+                    -5%
+                  </p>
+</div>
+<div class="grid h-48 grid-flow-col items-end justify-items-center gap-4 px-3 pt-4">
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary/20 dark:bg-primary/30" style="height: 30%;"></div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Tech</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary/20 dark:bg-primary/30" style="height: 80%;"></div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Science</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary/20 dark:bg-primary/30" style="height: 30%;"></div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Education</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary" style="height: 90%;"></div>
+<p class="text-xs font-medium text-primary">Lifestyle</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary/20 dark:bg-primary/30" style="height: 60%;"></div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">News</p>
+</div>
+<div class="flex w-full flex-col items-center gap-2">
+<div class="w-full rounded bg-primary/20 dark:bg-primary/30" style="height: 20%;"></div>
+<p class="text-xs font-medium text-gray-500 dark:text-gray-400">Ent.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 overflow-hidden rounded-lg border border-gray-200 bg-background-light dark:border-gray-800 dark:bg-background-dark/50">
+<div class="overflow-x-auto">
+<table class="min-w-full divide-y divide-gray-200 dark:divide-gray-800">
+<thead class="bg-background-light/50 dark:bg-background-dark/30">
+<tr>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400" scope="col">Category/Tag</th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400" scope="col">Total Views</th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400" scope="col">Avg. Watch Time</th>
+<th class="px-6 py-3 text-left text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400" scope="col">Engagement Rate</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-200 dark:divide-gray-800">
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-gray-900 dark:text-white">Tech</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">5,000</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">00:06:00</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">12%</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-gray-900 dark:text-white">Science</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">3,500</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">00:05:00</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">10%</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-gray-900 dark:text-white">Education</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">2,000</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">00:04:30</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">8%</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-gray-900 dark:text-white">Lifestyle</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">1,000</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">00:03:00</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">5%</td>
+</tr>
+<tr>
+<td class="whitespace-nowrap px-6 py-4 text-sm font-medium text-gray-900 dark:text-white">News</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">845</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">00:02:30</td>
+<td class="whitespace-nowrap px-6 py-4 text-sm text-gray-500 dark:text-gray-400">4%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

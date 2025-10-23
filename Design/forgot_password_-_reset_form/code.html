@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reset Password</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0f83bd",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Manrope"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<header class="w-full">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center py-6 border-b border-background-light-dark dark:border-background-dark-light">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+<h1 class="text-2xl font-bold text-gray-900 dark:text-white">Streamline</h1>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Home</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Live</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Library</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Categories</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="hidden md:inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-gray-700 bg-gray-200 dark:bg-gray-800 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-700">
+              Sign In
+            </button>
+<button class="md:hidden">
+<span class="material-symbols-outlined text-gray-900 dark:text-white">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="max-w-md w-full space-y-8 bg-white dark:bg-background-dark p-8 rounded-xl shadow-lg">
+<div>
+<h2 class="mt-6 text-center text-3xl font-extrabold text-gray-900 dark:text-white">
+            Set a new password
+          </h2>
+<p class="mt-2 text-center text-sm text-gray-600 dark:text-gray-400">
+            Your new password must be different from previous used passwords.
+          </p>
+</div>
+<form action="#" class="mt-8 space-y-6" method="POST">
+<div class="rounded-md shadow-sm -space-y-px">
+<div class="relative">
+<label class="sr-only" for="new-password">New Password</label>
+<input class="appearance-none rounded-t-md relative block w-full px-3 py-4 border border-gray-300 dark:border-gray-700 placeholder-gray-500 text-gray-900 dark:text-white bg-white dark:bg-gray-800 focus:outline-none focus:ring-primary focus:border-primary focus:z-10 sm:text-sm" id="new-password" name="password" placeholder="New Password" required="" type="password"/>
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center text-sm leading-5">
+<span class="material-symbols-outlined text-gray-400 cursor-pointer">
+                    visibility_off
+                </span>
+</div>
+</div>
+<div class="relative">
+<label class="sr-only" for="confirm-password">Confirm New Password</label>
+<input class="appearance-none rounded-b-md relative block w-full px-3 py-4 border border-gray-300 dark:border-gray-700 placeholder-gray-500 text-gray-900 dark:text-white bg-white dark:bg-gray-800 focus:outline-none focus:ring-primary focus:border-primary focus:z-10 sm:text-sm" id="confirm-password" name="confirm-password" placeholder="Confirm New Password" required="" type="password"/>
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center text-sm leading-5">
+<span class="material-symbols-outlined text-gray-400 cursor-pointer">
+                    visibility_off
+                </span>
+</div>
+</div>
+</div>
+<div class="space-y-2 pt-2">
+<p class="text-sm font-medium text-gray-700 dark:text-gray-300">Password strength:</p>
+<div class="flex items-center space-x-2">
+<div class="h-2 flex-1 bg-gray-200 dark:bg-gray-700 rounded-full">
+<div class="h-2 bg-red-500 rounded-full" style="width: 25%"></div>
+</div>
+<p class="text-sm text-red-500">Weak</p>
+</div>
+<ul class="text-xs text-gray-500 dark:text-gray-400 space-y-1 list-disc list-inside mt-2">
+<li>Use 8 or more characters</li>
+<li>Use a mix of letters, numbers &amp; symbols</li>
+</ul>
+</div>
+<div>
+<button class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-medium rounded-md text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary" type="submit">
+              Update Password
+            </button>
+</div>
+</form>
+</div>
+</main>
+</div>
+
+</body></html>

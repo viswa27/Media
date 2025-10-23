@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0f83bd",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .group:hover .group-hover\:block {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-20 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto flex items-center justify-between whitespace-nowrap border-b border-gray-200 dark:border-gray-800 px-4 sm:px-6 lg:px-8 py-3">
+<div class="flex items-center gap-4 text-gray-900 dark:text-white">
+<div class="h-8 w-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-2xl font-bold tracking-tight">Streamline</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-center gap-8">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Home</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Live</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Videos</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary" href="#">Categories</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-primary/20 dark:hover:bg-primary/30 hover:text-primary">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
+</svg>
+</button>
+<div class="relative group">
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-primary/20 dark:hover:bg-primary/30 hover:text-primary">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATPLr1AkSo5dW3SXVsmdmVI74_IVR7Spjqro61D2hWhLEojzm6XBe98g5A-E703q3zS1mnsTVtcA6tWOsuD6o1X1hXbZiZIY3mcthAoMMFG9o3MRxi0qYPX2C72eLqoAMBgHD2JQivMAjJ7gcPobLWfos3BqNeIEUCbfdHZTAIQ8t1LbcekY5lyFkmHYwJtqtu1Kx5jvITpFpJlRjTTfSw0Tx6jEsps-vIHj5zTGC-_iUWdfk8ItKXAT8LItoughBn0nXsgGAVq_I");'></div>
+</button>
+<div class="absolute right-0 mt-2 w-48 bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-lg shadow-lg group-hover:block hidden">
+<a class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">Profile</a>
+<a class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">Settings</a>
+<a class="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800" href="#">Logout</a>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main class="container mx-auto flex-1 px-4 sm:px-6 lg:px-8 py-12">
+<div class="max-w-4xl mx-auto">
+<h1 class="text-4xl md:text-5xl font-bold tracking-tight text-gray-900 dark:text-white mb-8">Cookie Policy</h1>
+<div class="space-y-8 text-lg leading-relaxed text-gray-700 dark:text-gray-300">
+<section>
+<p>This Cookie Policy explains how Streamline uses cookies and similar technologies to recognize you when you visit our website. It explains what these technologies are and why we use them, as well as your rights to control our use of them.</p>
+</section>
+<section>
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">What are Cookies?</h2>
+<p>Cookies are small data files that are placed on your computer or mobile device when you visit a website. Cookies are widely used by website owners to make their websites work, or to work more efficiently, as well as to provide reporting information.</p>
+</section>
+<section>
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Why Do We Use Cookies?</h2>
+<p>We use cookies for several reasons, including to improve your experience on our website, to understand how our website is used, and to personalize content and advertising. Specifically, we use cookies for the following purposes:</p>
+<div class="mt-6 space-y-6">
+<div class="flex items-start gap-4 p-6 rounded-lg bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-800">
+<div class="flex-shrink-0 h-8 w-8 text-primary">
+<svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<div>
+<h3 class="text-xl font-semibold text-gray-900 dark:text-white">Essential Cookies</h3>
+<p class="mt-1 text-base text-gray-600 dark:text-gray-400">These cookies are essential for the website to function properly. They enable basic functions such as page navigation and access to secure areas of the website.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-6 rounded-lg bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-800">
+<div class="flex-shrink-0 h-8 w-8 text-primary">
+<svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.5 6a7.5 7.5 0 1 0 7.5 7.5h-7.5V6Z" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M13.5 10.5H21A7.5 7.5 0 0 0 13.5 3v7.5Z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<div>
+<h3 class="text-xl font-semibold text-gray-900 dark:text-white">Analytical Cookies</h3>
+<p class="mt-1 text-base text-gray-600 dark:text-gray-400">These cookies allow us to analyze how visitors use our website, so we can measure and improve the performance of our site. For example, they help us understand which pages are most and least popular and see how visitors move around the site.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-6 rounded-lg bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-800">
+<div class="flex-shrink-0 h-8 w-8 text-primary">
+<svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<div>
+<h3 class="text-xl font-semibold text-gray-900 dark:text-white">Marketing Cookies</h3>
+<p class="mt-1 text-base text-gray-600 dark:text-gray-400">These cookies are used to make advertising messages more relevant to you. They perform functions like preventing the same ad from continuously reappearing, ensuring that ads are properly displayed for advertisers, and in some cases selecting advertisements that are based on your interests.</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">How Can You Control Cookies?</h2>
+<p>You have the right to decide whether to accept or reject cookies. You can exercise your cookie preferences by clicking on the appropriate opt-out links provided in the cookie policy or by adjusting your browser settings to refuse cookies. Please note that if you choose to refuse cookies, you may not be able to use the full functionality of our website.</p>
+</section>
+<section>
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Changes to This Cookie Policy</h2>
+<p>We may update this Cookie Policy from time to time to reflect changes to the cookies we use or for other operational, legal, or regulatory reasons. Please revisit this Cookie Policy regularly to stay informed about our use of cookies and related technologies.</p>
+</section>
+<section>
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Contact Us</h2>
+<p>If you have any questions about our use of cookies or other technologies, please email us at <a class="text-primary hover:underline" href="mailto:support@streamline.com">support@streamline.com</a>.</p>
+</section>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Streamline Admin Dashboard</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="flex h-screen">
+<aside class="w-64 flex-shrink-0 bg-background-light dark:bg-background-dark border-r border-slate-200 dark:border-slate-800 flex flex-col">
+<div class="h-16 flex items-center px-6 gap-3">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-slate-900 dark:text-white">Streamline</h1>
+</div>
+<nav class="flex-1 px-4 py-4 space-y-2">
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary font-semibold" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+            Dashboard
+          </a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-medium" href="#">
+<span class="material-symbols-outlined">video_library</span>
+            Content
+          </a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-medium" href="#">
+<span class="material-symbols-outlined">analytics</span>
+            Analytics
+          </a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-medium" href="#">
+<span class="material-symbols-outlined">monetization_on</span>
+            Monetization
+          </a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-medium" href="#">
+<span class="material-symbols-outlined">comment</span>
+            Comments
+          </a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-medium" href="#">
+<span class="material-symbols-outlined">subtitles</span>
+            Subtitles
+          </a>
+</nav>
+</aside>
+<main class="flex-1 flex flex-col overflow-y-auto">
+<header class="h-16 flex items-center justify-between px-8 border-b border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark sticky top-0 z-10">
+<div class="flex items-center gap-4">
+<button class="md:hidden">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">Dashboard</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAszv4s6c0keSpZ9ORDA5Utim9hNDiY1P9UO4y9bXWFEvSLPzHqPQJjzeEyBxJKKA2QcBvd9egpp3s7BmAD6iDz0YPuLeYyg5NTvWU9fy8_-ppGJAvcZhR5t2N9wfYdh1_MBtxroJm33Xyb-umnQjV-EDzhdOstxzeD7xNuWVPzhnmF3VXZWAGO7cEdJpRff-5xCqnur1DWaDhxFUIFyjlC3XUW2Y15XvqbP79hvlr3GBzgkGH9SJ6-PRbpUihwEPUWY-upMGFM12g");'></div>
+</div>
+</header>
+<div class="p-8 flex-1">
+<div class="mb-8">
+<p class="text-slate-500 dark:text-slate-400 text-lg">Welcome back, Alex</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mb-8">
+<div class="bg-white dark:bg-slate-900/50 p-6 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col gap-2">
+<p class="text-slate-500 dark:text-slate-400 font-medium">Total Video Views</p>
+<p class="text-3xl font-bold text-slate-900 dark:text-white">1,234,567</p>
+<p class="text-green-500 font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-base">trending_up</span>
+                +10%
+              </p>
+</div>
+<div class="bg-white dark:bg-slate-900/50 p-6 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col gap-2">
+<p class="text-slate-500 dark:text-slate-400 font-medium">Active Live Streams</p>
+<p class="text-3xl font-bold text-slate-900 dark:text-white">5</p>
+<p class="text-green-500 font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-base">trending_up</span>
+                +5%
+              </p>
+</div>
+<div class="bg-white dark:bg-slate-900/50 p-6 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col gap-2">
+<p class="text-slate-500 dark:text-slate-400 font-medium">New User Registrations</p>
+<p class="text-3xl font-bold text-slate-900 dark:text-white">123</p>
+<p class="text-green-500 font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-base">trending_up</span>
+                +15%
+              </p>
+</div>
+<div class="bg-white dark:bg-slate-900/50 p-6 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col gap-2">
+<p class="text-slate-500 dark:text-slate-400 font-medium">Content Uploads</p>
+<p class="text-3xl font-bold text-slate-900 dark:text-white">20</p>
+<p class="text-green-500 font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-base">trending_up</span>
+                +8%
+              </p>
+</div>
+</div>
+<div>
+<h2 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Recent Activity</h2>
+<div class="overflow-x-auto bg-white dark:bg-slate-900/50 rounded-xl border border-slate-200 dark:border-slate-800">
+<table class="w-full text-left">
+<thead class="border-b border-slate-200 dark:border-slate-800">
+<tr>
+<th class="px-6 py-4 text-sm font-semibold text-slate-600 dark:text-slate-300">Activity</th>
+<th class="px-6 py-4 text-sm font-semibold text-slate-600 dark:text-slate-300">Timestamp</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<td class="px-6 py-4 text-slate-500 dark:text-slate-400">User Sarah commented on 'The Future of AI'</td>
+<td class="px-6 py-4 text-slate-500 dark:text-slate-400">2 hours ago</td>
+</tr>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<td class="px-6 py-4 text-slate-500 dark:text-slate-400">New user David registered</td>
+<td class="px-6 py-4 text-slate-500 dark:text-slate-400">3 hours ago</td>
+</tr>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<td class="px-6 py-4 text-slate-500 dark:text-slate-400">Video 'The Future of AI' uploaded</td>
+<td class="px-6 py-4 text-slate-500 dark:text-slate-400">1 day ago</td>
+</tr>
+<tr class="border-b border-slate-200 dark:border-slate-800">
+<td class="px-6 py-4 text-slate-500 dark:text-slate-400">Live stream 'Tech Talk' ended</td>
+<td class="px-6 py-4 text-slate-500 dark:text-slate-400">2 days ago</td>
+</tr>
+<tr>
+<td class="px-6 py-4 text-slate-500 dark:text-slate-400">User Mark subscribed</td>
+<td class="px-6 py-4 text-slate-500 dark:text-slate-400">3 days ago</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<footer class="px-8 py-4 border-t border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark">
+<div class="flex flex-wrap items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+<p>© 2024 Streamline. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary" href="#">Terms of Service</a>
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+</main>
+</div>
+
+</body></html>

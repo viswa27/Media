@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Live Chat</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Spline Sans"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="flex h-screen w-full items-center justify-center p-4">
+<div class="flex h-[800px] w-full max-w-sm flex-col rounded-xl bg-white dark:bg-[#1A2A33]">
+<div class="border-b border-slate-200/50 dark:border-slate-700/50 p-4">
+<h2 class="text-lg font-bold text-slate-900 dark:text-white">Live Chat</h2>
+</div>
+<div class="flex-1 space-y-4 overflow-y-auto p-4">
+<div class="flex items-start gap-3">
+<div class="h-10 w-10 shrink-0 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA-nS5COTh1kUQmWrdJcesZR4ui65_ZArN3p-KxPF1u-98-_zj8nXFk0XSB4MSH7H0pZH465tyhrjgSjk3Yhlot5oGavKL00swgfPoVrRjTnebN1j1m8Emg8nIh-jJ2wqE3Y-yDKxSp6-5-ekQGJKjgmg2c1nTkCX0HuCTWvP-JxLqosTvKdypMoNUL_WNAlj7qz97kjPXssR1Lt-KErSnJK6_VxQYUtgTmOcGPxojtD5OYzP-CpxyKVY1dugHBoyRZsyXSx-7Ohd0")'></div>
+<div class="flex flex-col">
+<div class="flex items-baseline gap-2">
+<p class="text-sm font-bold text-slate-900 dark:text-white">Alex</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">10:00 AM</p>
+</div>
+<div class="mt-1 rounded-lg bg-slate-100 dark:bg-slate-800 p-2 text-sm text-slate-700 dark:text-slate-300">Great stream so far!</div>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="h-10 w-10 shrink-0 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAfShsLnuZuzasAUQEJelaV0UgSc4GeIVNKSGXEh1yZX2R7aB9nlJ2yS7JQxuquwhdOf7S7ND9x-kgL_At0lgg9a8DVPwL0r1xQuIKTNwGucwfNmyIX56MZAnWMIxtCYrev8roE1fK8henP0gOytdMq7LbJPBtW_MWdohCkKP39rgcC6sWcZ6ajA6vIdz3Qer4X5Abu6MjXesiMKA2J-hoyvtJr-2989FK7sYDmfzY5JTRMgufgp0fdHTrsdUpkKRywG5uRAbHxMXg")'></div>
+<div class="flex flex-col">
+<div class="flex items-baseline gap-2">
+<p class="text-sm font-bold text-slate-900 dark:text-white">Emily</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">10:05 AM</p>
+</div>
+<div class="mt-1 rounded-lg bg-slate-100 dark:bg-slate-800 p-2 text-sm text-slate-700 dark:text-slate-300">The insights are really valuable.</div>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="h-10 w-10 shrink-0 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8aBRkMrhiRLQ66IWg-ML84VXa4i6bmbeDereps4kA36Lzex4nIFJEsw30vAfAepbADyvHNgX-3x4XS_yGZxPDAqkRx-WT6B3JSNePfnj55vVtkAgfCz3XHSPqHMzAprSNQn0AkgGbxqOYXobv6OQTut0mqmrot4cjdj5minNo3G5X-RcSSVCbZiAqTuiMIOTUw_eWb2q5zXKZTXo1R02EFX15h-u8RzJNb-okfUiXztFBgeYmlkA5BPGkpypYLNAQePu5VCZhIvc")'></div>
+<div class="flex flex-col">
+<div class="flex items-baseline gap-2">
+<p class="text-sm font-bold text-slate-900 dark:text-white">David</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">10:10 AM</p>
+</div>
+<div class="mt-1 rounded-lg bg-slate-100 dark:bg-slate-800 p-2 text-sm text-slate-700 dark:text-slate-300">I have a question about AI in healthcare...</div>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="h-10 w-10 shrink-0 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSMtlcMNqRYzxqJIqglu9QJ8Sa16aQLlEang8THsZk4AcYap2Fqa7GZJs8bKsREofU4CiMkeIfTtxZF9W957fnVT_FOXbb3llszKkWLZZ9T1nVhMnKMxhRMn6sNad6rDhgmq9gEoMAZ7udvES8FXdXdFoGYmk_9BWDL-57lzQaMFvyrQyR1ezqcVt4atWgxwOqKkbIWuJIIHJQbeToTaqGub9egtQbL29VAcAqKsMgYroUP4D5ivWzTLV1uu2c8pFTdw_QvAm-sHQ")'></div>
+<div class="flex flex-col">
+<div class="flex items-baseline gap-2">
+<p class="text-sm font-bold text-slate-900 dark:text-white">Sophia</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">10:15 AM</p>
+</div>
+<div class="mt-1 rounded-lg bg-slate-100 dark:bg-slate-800 p-2 text-sm text-slate-700 dark:text-slate-300">This is so informative! 👍</div>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="h-10 w-10 shrink-0 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDXq6LZux1CnctKZHdtQ5OKUReqZJ1hcYIZ9ADwo6VKoP6x7To2icCQHEqMg1Ns2QLvN-S5TYHUn1fgf9vklgkvoujuvcAr_83mdZLaE0oPj_ObqbTDNRtW7G2bt6F2wY9kKJWJ75yoAW6w9n-1EQd3NWWJZU3w75qEtZhX7fP9ZwSp7mY9TfwrEkXvq6mdtR8ZmYh8W1xBRr7a3D-Ba9qxo-U0bGHPjT5k8YMHf2XsZe_erfE0N1k7GCAz9KXDIxZXs8K1Bs94M28")'></div>
+<div class="flex flex-col">
+<div class="flex items-baseline gap-2">
+<p class="text-sm font-bold text-slate-900 dark:text-white">Mark</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">10:20 AM</p>
+</div>
+<div class="mt-1 rounded-lg bg-slate-100 dark:bg-slate-800 p-2 text-sm text-slate-700 dark:text-slate-300">Looking forward to the Q&amp;A.</div>
+</div>
+</div>
+</div>
+<div class="border-t border-slate-200/50 dark:border-slate-700/50 p-4">
+<div class="flex items-center gap-2">
+<input class="flex-1 rounded-lg border-slate-300 bg-slate-100 px-4 py-2 text-sm text-slate-800 placeholder-slate-400 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:placeholder-slate-500" placeholder="Type your message..." type="text"/>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg text-slate-500 hover:text-primary dark:text-slate-400 dark:hover:text-primary">
+<span class="material-symbols-outlined"> sentiment_satisfied </span>
+</button>
+<button class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white hover:bg-primary/90">
+<span class="material-symbols-outlined"> send </span>
+</button>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

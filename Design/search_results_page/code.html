@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<header class="sticky top-0 z-10 flex w-full items-center justify-between border-b border-white/10 bg-background-light/80 px-10 py-4 backdrop-blur-sm dark:border-white/5 dark:bg-background-dark/80">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-black dark:text-white">
+<div class="h-8 w-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold">Streamline</h2>
+</div>
+<nav class="hidden items-center gap-6 md:flex">
+<a class="text-sm font-medium text-black/60 transition-colors hover:text-primary dark:text-white/60 dark:hover:text-primary" href="#">Home</a>
+<a class="text-sm font-medium text-black/60 transition-colors hover:text-primary dark:text-white/60 dark:hover:text-primary" href="#">Live</a>
+<a class="text-sm font-medium text-black/60 transition-colors hover:text-primary dark:text-white/60 dark:hover:text-primary" href="#">Videos</a>
+<a class="text-sm font-medium text-black/60 transition-colors hover:text-primary dark:text-white/60 dark:hover:text-primary" href="#">Series</a>
+<a class="text-sm font-medium text-black/60 transition-colors hover:text-primary dark:text-white/60 dark:hover:text-primary" href="#">Categories</a>
+</nav>
+</div>
+<div class="flex items-center justify-end gap-4">
+<label class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-black/40 dark:text-white/40"> search </span>
+<input class="h-10 w-full min-w-40 max-w-xs rounded-lg border-white/20 bg-black/5 pl-10 pr-4 text-sm text-black placeholder:text-black/40 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:border-white/10 dark:bg-white/5 dark:text-white dark:placeholder:text-white/40 dark:focus:ring-offset-background-dark" placeholder="Search" value=""/>
+</label>
+<div class="h-10 w-10 shrink-0 rounded-full bg-cover bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAT5Lj_IvgZL7prncMx5dJ2YYqdMwu4nNwie3njGyWRLKxHzkm-ul3koX8wI8uXWaWDhIUt6Y4ned8HYc9-S9aIxTbKGFhG_eyY77dNjPe2EB9sX4_yK4EXMl4fOOi9UVkvDMwt00WtQ_mBl89At_21-P8lArZT8ZbWIkFXLtbqVMzWN_8WGq3SI48nsmeDBZnSVjLnPN9mTt4egivBgmVSQn2R7zgywRfQrtbiW9kjqd4pE9FkF_PmCAQSnb-ipqY4ojyx3cjdVz4");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-10">
+<div class="w-full max-w-7xl px-4 md:px-8">
+<div class="mb-8 px-4">
+<label class="relative">
+<span class="material-symbols-outlined pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-black/40 dark:text-white/40"> search </span>
+<input class="w-full rounded-lg border border-white/20 bg-black/5 py-3 pl-12 pr-10 text-base text-black placeholder:text-black/40 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:border-white/10 dark:bg-white/5 dark:text-white dark:placeholder:text-white/40 dark:focus:ring-offset-background-dark" value="Search query"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-black/40 transition-colors hover:text-black dark:text-white/40 dark:hover:text-white">
+<span class="material-symbols-outlined"> close </span>
+</button>
+</label>
+</div>
+<div class="mb-6 flex flex-wrap items-center justify-between gap-4 px-4">
+<h2 class="text-2xl font-bold text-black dark:text-white">Search Results <span class="text-black/50 dark:text-white/50">(12)</span></h2>
+<div class="flex flex-wrap items-center gap-3">
+<button class="flex h-10 items-center gap-2 rounded-lg bg-black/5 px-4 text-sm font-medium text-black transition-colors hover:bg-black/10 dark:bg-white/5 dark:text-white dark:hover:bg-white/10">
+<span>Sort by: Relevance</span>
+<span class="material-symbols-outlined text-base"> expand_more </span>
+</button>
+<button class="flex h-10 items-center gap-2 rounded-lg bg-black/5 px-4 text-sm font-medium text-black transition-colors hover:bg-black/10 dark:bg-white/5 dark:text-white dark:hover:bg-white/10">
+<span>Duration</span>
+<span class="material-symbols-outlined text-base"> expand_more </span>
+</button>
+<button class="flex h-10 items-center gap-2 rounded-lg bg-black/5 px-4 text-sm font-medium text-black transition-colors hover:bg-black/10 dark:bg-white/5 dark:text-white dark:hover:bg-white/10">
+<span>Date</span>
+<span class="material-symbols-outlined text-base"> expand_more </span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-[repeat(auto-fill,minmax(250px,1fr))] gap-x-6 gap-y-8">
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuALyG1v9DWLO7WuGc6-wjMJe8BzNQBG_gQRY_1X7SoT_FuyuSudAcPrKVW4Qas-T5M3Db2Di9g3al_tb-psEYspj5Wh4zZZxzs2qpzMuiEs-FcV2ochSDhmKVfPNEVZx5ZkJSRuYn97pRlsNqX9kHobXhlwzhYddDr_rLeOrFZOqKDlXRSyk4m4EBi1MNbyBqXxgfOuqpBZP2viw8UPd0wA3Mn-5-ZYvXKYULggGJk1Xj8W0MnZsOGLhlh8fXzhOywWay2cySK8F5k");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">The Art of Storytelling</p>
+<p class="text-sm text-black/60 dark:text-white/60">Ethan Carter</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD1XteVPkI792mldJMnFdMHAikVx4ZQc2F6CdbPHy1cCLQlXCtJjpsuYFbMHpN7gIeR5sxd0vVaA8BNDNbrlFdBos5huLgeY7S-GpVy7f0Q_30P4PTHKzaxsIUoT6lhPjiRgKCW2igDZXLFdTSPJ8FO8VbJRegN7mgSoDH-9ba-DyQW4dlG_30ppDGEFh7hmg69FnGjloS3hImW54ahP_u1_45eRS94kjhzqP6UzbifR1DCdQ_CMH-t-Gyup4YABsf5wA3-Wy5-WHQ");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Mastering the Craft of Writing</p>
+<p class="text-sm text-black/60 dark:text-white/60">Sophia Bennett</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBh4DR1_-h4k3yg2agNxKmROpNmPafTxolvUjmdwGlqwK_dwVf1e44LLbyvbjjFwrKHlSBwNgbduZCr07GgtcMRMqFu5TWn6hOUN4ccV6K4Uedeb69c5n7TBXywFrxFedoKz8Cxh2fmmLiBGbbIbvcySIPJ9boq3EC5JWCzrIa7JddjDIFXAxNQ8aNF1icNVTEewfW9VR9vLoBGIYDszj8IyThQOR4aafkdoSEPg6VjHmY4y6t3fQEj4k2w5EldXTTf9FapifCDZs");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">The Science of Persuasion</p>
+<p class="text-sm text-black/60 dark:text-white/60">Oliver Hayes</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBgYqyUpUNTg89yc0unX2pWfzJ3hj5XaVmLGZi1KbLV4_Kz6S7ZC7VEJTHOkCHRD1owHYJezO6wPR8CNipkpjELkwgI3OoXRDu-z47e6VyL9jZcy3xrSmGFAooLg-nbA44JIXnb7At8G5d3FsZbXivGbtl82TyMbsbi8KLnMpHys3FnRELauIY_ax5lEbNHCkGb25CyBZFiStRHVBTWFu9BbUHjSVUoJ0azFqLTM3f6JoFO3u5w3aG2jMHl5GWkjU8tnTMCQbm8XHc");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Effective Communication Strategies</p>
+<p class="text-sm text-black/60 dark:text-white/60">Ava Morgan</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDkzoaLaeZzAySRjb0USchouIy5MVmxZe_XWihA5bL_kQO3aGZHWCrnGdHpXdcEPHt65HX6O2Q9drpwN1A_D5Iav8ujXaMGAn7Nzv3jt2fh0CDjWk1szEP3H4ChiLH7WpnobbMaObDhVDDdus2EAI2kFE7dXnNJjBCAWv0sKX4a_KKCdGOfI-bSmu9BpEdkRi_lHUUSgohMwvSZG4ZjevCd3dAXZDlz0ZrSJ6dPztrG1QBYrm11ZGE90u0NqV9GBJoLXcvyyNZC1oc");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Public Speaking Mastery</p>
+<p class="text-sm text-black/60 dark:text-white/60">Liam Foster</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwp33lysE8mtD4pAQX5gIJhWYPCJ8mM8oU6Urc75GRsEsgtYsbR1sBZkWs_lDNNKf71wwzYxI0HStPC0CGwsBQZ72MPU8n8Nm_VFfi1pYieFh03I7BcGmZN39NnmPvWHbAJFspqP9LbPJQT97Z5fzEe75vUgKSUmtEOuecM5sEXQSod4rLiTNet5tr81D86J8z7HOoedA1P3hZgcVTyFrpgY4mOSYr74qOr9-ZxkR0CI7Qs9H8MAPEDNzjeEr75hTAoTjku3OtyAM");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Creative Writing Workshop</p>
+<p class="text-sm text-black/60 dark:text-white/60">Isabella Clark</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZS0_NI2jAmER17aowy3m2TDF50aXLw9ybj1Esv18CGfnVtaJT4T-499oY7JMvF62W5-eMk8eQIKDVJtks9AbYRV3-P1uBQDxwO7b0sc1f5qn2HFOtDLiPJTfZ4HdbyqLnbSm6dYyP5WrZGokVAwd21kVC7IIYNcx8qlPGvwJ0_pGhKbP-pCcoR1MA0FHDAWn5cMZF0Mh9vhY9DqWRwTo-PwdBy8qnIP_VeW9tiJm5WC0buh432YvqEspsqqhMLfFx25qgumgPwt4");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Advanced Screenwriting Techniques</p>
+<p class="text-sm text-black/60 dark:text-white/60">Noah Turner</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB3GQU2Kbe0bpOKjTD0avJ1MH3sG3cFxuDzaB2L4xcybYSX6jPlUimXX-leXZRYZ0PfNLyFhJUCN8-ivDIc17c5I6Vuc1m8B4NmR7VGA-WL95HhC0BGpaxtX0SWk2WYEwmF_9WWPSEqY5iuoVxKEBgdnagVxM_HEjBNc-hKQoWYPSqM1u7GxXG-TEIvybNnN1wS7B4fJXEo-QgQ0yjMTvDmpY_vNO9roD4vRIEv8j699g6-y3INunZjUF4DJZQ6em_kyHsaSVV3k14");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Documentary Filmmaking Essentials</p>
+<p class="text-sm text-black/60 dark:text-white/60">Mia Cooper</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCpiguhcgxaFO-jAcPsr86D2IGeALZrot40lZaAYrTjyFH2Qdbl12VheTbVUXorO40y2t3hFlzz6VkszGtZN28gnrCUKS3gJIeLtWzGULdO4-FU6JcSQkp24HlaDwg8qaY1xogYpR-8R7VnLKLc0zbpiTMJFURw89QLIf7pxHL43KHCIQNW_dfaL88odcQG6v3hRGBs98rFoOWQ-zB__FIoVXpkhTRwntCbVcC3OBCVBJn5o_aguiKEnd0lB1XoKCkKrwkeIuaohsM");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">The Business of Media</p>
+<p class="text-sm text-black/60 dark:text-white/60">Jackson Reed</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuASSzqrQ8IoMQ-1knUS5ZNO7-TOECdm8YkNWePFe1wrlJNd0gkE3-QxZHBTvGQZYHGUeOXw5j2juI6_pbLmBxDPVLzurWUbIteQ7TTqdpG1d1vPbJaWHoMchRTldqsLyzgj_bpnTP7MA5PFwE_-hglD-uQzyRCJBPnBd_tX9mWKjm7-t5FHOvuBP0obMwEq1lT0KobbyJmDeBXFnp2GLGrMdZ_vlJX_O4LGJeQ-b2kesGzhttV3FdvK5C0MOoaUBwErhYCfLg4WZ_0");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Digital Media Marketing</p>
+<p class="text-sm text-black/60 dark:text-white/60">Chloe Evans</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_M4dCuC7e3-9xnuIVsMWY8oHAPfI51MDJbUmmWpLciqDhH4pdqZoOBDGr5Vcdbo5wKrgRoIwBuBDRwMmk_17kpswKNmyuHWGrvSigSP9vmbw6qV6QYq79Qyo0KoQWf-GO1dPF6k7_DDVZ6rDdCYEhtTzuI0f5IuZFDf0tGzoJWZuQRK4Z1kqIMaSxupDAormX2faDrDIA2xU-RqcKtPQ48Eb3hilBRDCKe6I3W6NFQwLDe8S4aYp_n0sSW_RXLd_-ySjbGZw1T00");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Content Creation for Social Media</p>
+<p class="text-sm text-black/60 dark:text-white/60">Lucas Parker</p>
+</div>
+</div>
+<div class="group flex flex-col gap-3">
+<div class="aspect-video w-full overflow-hidden rounded-lg bg-cover bg-center bg-no-repeat transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSDMkj-kZg8OqAl26qxbYtePF_Uov3OTbqLJGw2F0BPOuLOmQq5peekCnbQdkku0GGx97SOpHmiVzxHbWidChheScGptPg62u8FtRnvIOnOFiQ8-L8tdC6zAtbWt_zDH9JxhEGJkuvC64JVtU10-ryfBaeYdnZc4gzMdE53qQKCdDhl2twC59pvC5nF6q3sbcp4q1TALpnzMfgabR5FgVJujd_A4Fp5c46-vQhnUZTLt0SrGDEMrgwfAdHVa4QaxJrPNBQGAJRs4w");'></div>
+<div>
+<p class="font-semibold text-black dark:text-white">Video Editing Fundamentals</p>
+<p class="text-sm text-black/60 dark:text-white/60">Emily Wright</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

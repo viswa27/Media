@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Watchlist</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: '#0f83bd',
+              'background-light': '#f6f7f8',
+              'background-dark': '#101c22'
+            },
+            fontFamily: {
+              display: ['Manrope']
+            },
+            borderRadius: {
+              DEFAULT: '0.25rem',
+              lg: '0.5rem',
+              xl: '0.75rem',
+              full: '9999px'
+            }
+          }
+        }
+      };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen flex-col">
+<header class="sticky top-0 z-10 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm shadow-md">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between">
+<div class="flex items-center space-x-8">
+<a class="flex items-center space-x-2" href="#">
+<span class="material-symbols-outlined text-primary text-3xl">play_circle</span>
+<span class="text-xl font-bold text-gray-900 dark:text-white">Streamline</span>
+</a>
+<nav class="hidden md:flex space-x-6">
+<a class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Live</a>
+<a class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Videos</a>
+<a class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Series</a>
+<a class="text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Categories</a>
+</nav>
+</div>
+<div class="flex items-center space-x-4">
+<div class="hidden sm:block">
+<label class="relative">
+<span class="sr-only">Search</span>
+<span class="material-symbols-outlined absolute inset-y-0 left-0 flex items-center pl-3 text-gray-500 dark:text-gray-400">search</span>
+<input class="block w-full rounded-full bg-background-light/70 dark:bg-background-dark/70 py-2 pl-10 pr-3 text-sm placeholder:text-gray-500 dark:placeholder:text-gray-400 focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Search..." type="text"/>
+</label>
+</div>
+<button class="p-2 rounded-full hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300">notifications</span>
+</button>
+<button class="h-10 w-10 rounded-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCHCg54XyDiRK4M0_O5xViygv3yoqbI-cQeodXb3DPYKto6zw45Uj2d7JHNhlwkYS7Oyp539gu7GnV6MJpTB20OGCSxnXo2u9nK64iLWVF_H1mnpOiLG1FgLoPlG_Iyy3Sq2fb1PXqvDJ8TmICyjGwFTQKsVunlSnTNEdaS_66UdrWuh5tj3Xwt4jdglIcaqgPg6_Bud7ez4yCbtIktlOMBhsxjK4qVn_itSAb0RRZhATR_puRDaC05G1GEMAtcLyiZMGW3MEQQVLM');"></button>
+</div>
+</div>
+</div>
+</header>
+<main class="container mx-auto flex-grow px-4 sm:px-6 lg:px-8 py-8">
+<div class="mx-auto max-w-4xl">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-8">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white">My Watchlist</h1>
+<div class="mt-4 sm:mt-0 flex items-center space-x-2">
+<button class="flex items-center space-x-2 px-4 py-2 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary text-sm font-medium hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<span class="material-symbols-outlined text-base">add</span>
+<span>Add Video</span>
+</button>
+<button class="flex items-center space-x-2 px-4 py-2 rounded-lg bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-200 text-sm font-medium hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+<span class="material-symbols-outlined text-base">edit</span>
+<span>Edit</span>
+</button>
+</div>
+</div>
+<div class="space-y-6">
+<div class="group flex flex-col md:flex-row items-start gap-6 p-4 rounded-lg bg-background-light dark:bg-background-dark shadow-sm hover:shadow-lg transition-shadow duration-300 border border-transparent hover:border-primary/30">
+<div class="w-full md:w-1/3 relative">
+<div class="aspect-video w-full rounded-lg bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAk4LocXTVpBUJhQL0VAJvC0m-IT0MrORl5UhSnnATpamzGddJ6FxQN-3WpKSyesGeNTZn6IOQB2lfikxW3r0AaKVV4ITAgQOgcBzm8MELeMEAl_wJiNV15vdC5kP-4mofAaAAetNXSpcmG0vUBE7L1x0xvGYU9-AoVP4Uddd0PtmHq7BvEUqQlh0rWoPFClk-T6522lTtrNtpe2iMmE23bzIrujyvpIXm1r8MkRINuYkYf0fWnxVFwHVkSwCqi6tqjR0Uomck0LFw');"></div>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-lg">
+<button class="bg-primary text-white p-3 rounded-full">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 mb-1">Added 2 days ago</p>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">The Art of Storytelling</h3>
+<p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">Learn how to craft compelling narratives that captivate audiences.</p>
+</div>
+<div class="mt-4 flex items-center space-x-2">
+<button class="flex items-center space-x-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+<span class="material-symbols-outlined text-sm">delete</span>
+<span>Remove</span>
+</button>
+<button class="flex items-center space-x-1.5 px-3 py-1.5 text-xs font-medium rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-sm">drag_handle</span>
+<span>Reorder</span>
+</button>
+</div>
+</div>
+</div>
+<div class="group flex flex-col md:flex-row items-start gap-6 p-4 rounded-lg bg-background-light dark:bg-background-dark shadow-sm hover:shadow-lg transition-shadow duration-300 border border-transparent hover:border-primary/30">
+<div class="w-full md:w-1/3 relative">
+<div class="aspect-video w-full rounded-lg bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDAOYNl4-etUzWi2Az47ZhrTXXIEad_rTBrdE1sMEvI3DicmiCedVZny1aEcOMWc2mt556GUoGl4yvBgm-T-g7rsvK6l4yJg7x5NFoLm9RJTmWPQJYW3Sz3qOHF1BfFKQ-Zdsi9C8Zrwrajw3-JLx0utWgxS1d-lR3lTN61QLAlOV3oqCcCTjRuyZphiy3d_VilrZSskjpCYLyXRJKQk-hGR8IdXXBdqbOoJ8cYTRoqcvGUb1IsMzQ4E3_r_SO_IOPs2rAsmHl4uj8');"></div>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-lg">
+<button class="bg-primary text-white p-3 rounded-full">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 mb-1">Added 1 week ago</p>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Mastering Photography</h3>
+<p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">Explore the techniques and secrets of professional photographers.</p>
+</div>
+<div class="mt-4 flex items-center space-x-2">
+<button class="flex items-center space-x-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+<span class="material-symbols-outlined text-sm">delete</span>
+<span>Remove</span>
+</button>
+<button class="flex items-center space-x-1.5 px-3 py-1.5 text-xs font-medium rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-sm">drag_handle</span>
+<span>Reorder</span>
+</button>
+</div>
+</div>
+</div>
+<div class="group flex flex-col md:flex-row items-start gap-6 p-4 rounded-lg bg-background-light dark:bg-background-dark shadow-sm hover:shadow-lg transition-shadow duration-300 border border-transparent hover:border-primary/30">
+<div class="w-full md:w-1/3 relative">
+<div class="aspect-video w-full rounded-lg bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDIpH5KV4HfMJy1YPH_nmjcm3FhqsD7YhiI4QAtwaM28sX5Yjhx5bso_AHMdnlE8mGXYEt2EJzql_E9wZvNIm4aM4CGdFhRPVcPZotb3z0iRF3RCx37VccbYMSXbaQ933FZQbjItARx4ooJuH0kA5dp2va3U2H94KW-amho4RHVvHUolJgLFhS_sJN3Yff56J69J_iSkPqstiGHXlcFEEIQ4-mgiW7Xc1-__UpwR59gYJDBzE2W5TP1R30J2_RSL3CY5Sa1VxlJK6o');"></div>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-lg">
+<button class="bg-primary text-white p-3 rounded-full">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 mb-1">Added 2 weeks ago</p>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">The Science of Happiness</h3>
+<p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">Discover the principles of positive psychology and how to apply them to your life.</p>
+</div>
+<div class="mt-4 flex items-center space-x-2">
+<button class="flex items-center space-x-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+<span class="material-symbols-outlined text-sm">delete</span>
+<span>Remove</span>
+</button>
+<button class="flex items-center space-x-1.5 px-3 py-1.5 text-xs font-medium rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-sm">drag_handle</span>
+<span>Reorder</span>
+</button>
+</div>
+</div>
+</div>
+<div class="group flex flex-col md:flex-row items-start gap-6 p-4 rounded-lg bg-background-light dark:bg-background-dark shadow-sm hover:shadow-lg transition-shadow duration-300 border border-transparent hover:border-primary/30">
+<div class="w-full md:w-1/3 relative">
+<div class="aspect-video w-full rounded-lg bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC1Ub7ar4bDzRD91AxP_CLuTl21GkzcUrgCsLIeQEJ9bK1C83Gk_d4NfhuB5ZgE18niPAcTXV47HzTEOdvZ1JFwFFlo-Tt0Wr-HbDQzb0lZhsAs3kQWNxJ88k0z5hayo-OoiOHGRyHCSLF2v0iss2TV1Z5KRu4K8DZ-eV38KvjUd_FeYgOFUcNqAxKH3Z60sCohsDWo9y-6A-sNznbZWrI1SjMxfzIHLPFgEepIj6uHfzn-aXoFN1UjOxTUcosMzpDBaCJa8im3ErY');"></div>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-lg">
+<button class="bg-primary text-white p-3 rounded-full">
+<span class="material-symbols-outlined text-4xl">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 mb-1">Added 1 month ago</p>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Creative Writing Workshop</h3>
+<p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">Unleash your inner writer with practical exercises and expert guidance.</p>
+</div>
+<div class="mt-4 flex items-center space-x-2">
+<button class="flex items-center space-x-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+<span class="material-symbols-outlined text-sm">delete</span>
+<span>Remove</span>
+</button>
+<button class="flex items-center space-x-1.5 px-3 py-1.5 text-xs font-medium rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-sm">drag_handle</span>
+<span>Reorder</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

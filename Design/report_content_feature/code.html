@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0f83bd",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+        --radio-dot-svg: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27%230f83bd%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3ccircle cx=%278%27 cy=%278%27 r=%274%27/%3e%3c/svg%3e');
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-white/10 dark:border-white/10 px-10 py-3 bg-background-light dark:bg-background-dark sticky top-0 z-10">
+<div class="flex items-center gap-4 text-slate-800 dark:text-white">
+<svg class="h-6 w-6 text-primary" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12 2L21 8.5V21.5H15V15.5H9V21.5H3V8.5L12 2ZM12 4.333L5 9.5V19.5H7V13.5H17V19.5H19V9.5L12 4.333Z" fill-rule="evenodd"></path>
+</svg>
+<h2 class="text-lg font-bold tracking-tight">Streamr</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Live</a>
+<a class="text-sm font-medium text-primary dark:text-primary" href="#">Library</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Community</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full h-10 w-10 text-slate-500 dark:text-slate-400 hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-10 w-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD0Wru5tdGGku9Nyh73AmFIa3kDdZ0x-AC1JCxdml4OfPV6ZyLy0QWiC1bwXSeNMoZZqy-ufl2DZdkDJVTx4JBfwGvDE2SX1ZH4BTtBbah6MGdnv9Np1G7FAVqW62PlsxNaaZC-FvNlK8X2ySc847Iu0riC2CfEOWVJmv_Y6bf0JS5U3c1bj-nmTuLzZPpVzoq0Swm3r48cp7TOdSPw0KXlhvF1oVtVXDOxqAV3dkPDBu770yd149WUDdYajtSoAavU169wK1Bxryw");'></div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center py-12 px-4">
+<div class="w-full max-w-2xl mx-auto bg-background-light dark:bg-background-dark/50 rounded-lg shadow-xl border border-slate-200 dark:border-slate-800">
+<div class="p-6 sm:p-8">
+<div class="space-y-2">
+<h2 class="text-2xl sm:text-3xl font-bold text-slate-800 dark:text-white">Report Content</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm">
+              Your feedback is valuable in helping us keep the community safe. Please select a reason for reporting this content.
+            </p>
+</div>
+<form class="mt-8 space-y-6">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<label class="flex items-center gap-3 p-4 rounded-lg border border-slate-300 dark:border-slate-700 has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10 cursor-pointer transition-all">
+<input checked="" class="h-5 w-5 appearance-none rounded-full border-2 border-slate-400 dark:border-slate-600 checked:bg-[image:--radio-dot-svg] checked:border-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark" name="report-reason" type="radio"/>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Spam</span>
+</label>
+<label class="flex items-center gap-3 p-4 rounded-lg border border-slate-300 dark:border-slate-700 has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10 cursor-pointer transition-all">
+<input class="h-5 w-5 appearance-none rounded-full border-2 border-slate-400 dark:border-slate-600 checked:bg-[image:--radio-dot-svg] checked:border-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark" name="report-reason" type="radio"/>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Hate Speech</span>
+</label>
+<label class="flex items-center gap-3 p-4 rounded-lg border border-slate-300 dark:border-slate-700 has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10 cursor-pointer transition-all">
+<input class="h-5 w-5 appearance-none rounded-full border-2 border-slate-400 dark:border-slate-600 checked:bg-[image:--radio-dot-svg] checked:border-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark" name="report-reason" type="radio"/>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Misleading Content</span>
+</label>
+<label class="flex items-center gap-3 p-4 rounded-lg border border-slate-300 dark:border-slate-700 has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10 cursor-pointer transition-all">
+<input class="h-5 w-5 appearance-none rounded-full border-2 border-slate-400 dark:border-slate-600 checked:bg-[image:--radio-dot-svg] checked:border-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark" name="report-reason" type="radio"/>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Harassment</span>
+</label>
+<label class="flex items-center gap-3 p-4 rounded-lg border border-slate-300 dark:border-slate-700 has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10 cursor-pointer transition-all">
+<input class="h-5 w-5 appearance-none rounded-full border-2 border-slate-400 dark:border-slate-600 checked:bg-[image:--radio-dot-svg] checked:border-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark" name="report-reason" type="radio"/>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Copyright Violation</span>
+</label>
+<label class="flex items-center gap-3 p-4 rounded-lg border border-slate-300 dark:border-slate-700 has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10 cursor-pointer transition-all">
+<input class="h-5 w-5 appearance-none rounded-full border-2 border-slate-400 dark:border-slate-600 checked:bg-[image:--radio-dot-svg] checked:border-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark" name="report-reason" type="radio"/>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Other</span>
+</label>
+</div>
+<div>
+<label class="sr-only" for="details">Additional details (optional)</label>
+<textarea class="form-textarea w-full resize-none rounded-lg border border-slate-300 dark:border-slate-700 bg-white/50 dark:bg-slate-900/50 p-4 text-sm text-slate-700 dark:text-slate-300 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:border-primary focus:ring-primary min-h-[120px]" id="details" placeholder="Additional details (optional)"></textarea>
+</div>
+<div class="flex justify-end pt-2">
+<button class="inline-flex items-center justify-center rounded-lg h-11 px-6 bg-primary text-white text-sm font-bold shadow-md hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-all" type="submit">
+                Submit Report
+              </button>
+</div>
+</form>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

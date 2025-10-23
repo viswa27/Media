@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Newsreader:wght@400;500;700;800&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0f83bd",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Newsreader"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="group/design-root relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-gray-200/50 dark:border-gray-700/50 px-10 py-4 shadow-sm">
+<div class="flex items-center gap-4 text-gray-900 dark:text-white">
+<div class="h-8 w-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-2xl font-bold leading-tight tracking-tight">Streamr</h2>
+</div>
+<nav class="flex items-center justify-end gap-8">
+<div class="hidden items-center gap-8 md:flex">
+<a class="text-base font-medium text-gray-700 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Home</a>
+<a class="text-base font-medium text-gray-700 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Live</a>
+<a class="text-base font-medium text-gray-700 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Videos</a>
+<a class="text-base font-bold text-primary dark:text-primary" href="#">About Us</a>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-5 py-2.5 text-sm font-bold text-white shadow-md transition-all hover:bg-primary/80">
+<span class="truncate">Subscribe</span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZhxF4SgT-hqv6y1CRT_IFReiYyqHI1_HIa_qwqd6VwxV2FZodWQ700lqsy7bFYN6ckNYCzY8cfsxPkYfX3lSbfjyRzkW03oIjZ7-RN63iOXSVseB5fFQ466RMXo2trA9mBVtjL3wG5GwR6edPA_41Q9Ls_BygBxx5ZuaiX8hYUBxVB27xb49XlboCJOxSaAhzSxd3rWtozsJ4lviMHsgZlHMcKpTiRgrQEqtClWjC9QA3x6ObV9Inl7TcIS6chbywNyJW7FFmBWA");'></div>
+</nav>
+</header>
+<main class="flex flex-1 justify-center py-16 sm:py-24">
+<div class="layout-content-container flex w-full max-w-4xl flex-col gap-12 px-4">
+<div class="text-center">
+<h1 class="text-5xl font-extrabold tracking-tighter text-gray-900 dark:text-white sm:text-6xl">About Streamr</h1>
+<p class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-gray-600 dark:text-gray-400">
+                Streamr is a cutting-edge media platform dedicated to delivering high-quality live streams and archived videos. Our mission is to inform, educate, and entertain
+                audiences worldwide through engaging and accessible content.
+              </p>
+</div>
+<div class="grid grid-cols-1 gap-12 md:grid-cols-2 md:gap-16">
+<div class="space-y-8">
+<h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Our Story</h2>
+<p class="text-base leading-relaxed text-gray-600 dark:text-gray-400">
+                  Founded in 2020, Streamr began as a small project with a big vision: to revolutionize the way people consume online video content. Over the years, we've grown
+                  into a leading platform, partnering with top creators and organizations to bring you the best in live and on-demand video. Our journey has been marked by
+                  innovation, a commitment to quality, and a passion for connecting people through shared experiences.
+                </p>
+</div>
+<div class="space-y-8">
+<h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Our Values</h2>
+<ul class="space-y-4 text-base leading-relaxed text-gray-600 dark:text-gray-400">
+<li><strong class="font-semibold text-gray-800 dark:text-gray-200">Quality:</strong> We deliver content that meets the highest standards.</li>
+<li><strong class="font-semibold text-gray-800 dark:text-gray-200">Accessibility:</strong> Knowledge and entertainment for everyone.</li>
+<li><strong class="font-semibold text-gray-800 dark:text-gray-200">Innovation:</strong> Pushing the boundaries of online video.</li>
+<li><strong class="font-semibold text-gray-800 dark:text-gray-200">Community:</strong> Fostering a vibrant community of viewers and creators.</li>
+<li><strong class="font-semibold text-gray-800 dark:text-gray-200">Integrity:</strong> Operating with transparency and honesty.</li>
+</ul>
+</div>
+</div>
+<div class="space-y-12">
+<div class="text-center">
+<h2 class="text-4xl font-bold tracking-tight text-gray-900 dark:text-white">Meet the Team</h2>
+<p class="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-gray-600 dark:text-gray-400">
+                  Our team is composed of talented and passionate individuals dedicated to bringing you the best in online video.
+                </p>
+</div>
+<div class="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
+<div class="flex flex-col items-center gap-4 text-center">
+<div class="h-32 w-32 rounded-full bg-cover bg-center bg-no-repeat shadow-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBJeK6YBbF_Lzd_S3DcQIGCaNcEmxdRQNDZIaqQJawJI5HPVEcuXkIg-9gOuc5YUUcsAXm5imydGUIQTE4EdjuXo-k0CrEjIIEQFtP9EW8SLEcpjmzN06MV7UpxuQsnfZKHX9WjrKtEacwRH5l6UQyfm2Js9g8Zp19P0Nkre1HQMKm1TUzMIe9wSNtfdClUaOUn7vq_9nWjXHvGAiGMgrUawq-aXZW0fwRL0FZrGOq8WKXe54htWLclQM0vvUuWwatt5DzrxJ-SKI4");'></div>
+<div>
+<p class="text-lg font-bold text-gray-900 dark:text-white">Ethan Carter</p>
+<p class="text-base text-primary">CEO</p>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 text-center">
+<div class="h-32 w-32 rounded-full bg-cover bg-center bg-no-repeat shadow-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAkaky5QDqQoP3dRy6uvAnNqNd1sSZYxbOnCFA_pYKXQYqtfamEacT1ew6IVfWUw3WOWWI6F3RKoJc07-TQWqSYb5VEhCIQSZR4d-W4JIMJwX65XTw03qMx09_pT7JJw1ycvvrqlT0Qxn3QNhzwi53b2jyhTfGpes-txH7bcw2CcMxP79C4FsRfIuwr2cRrL6LCfyI_7-jUaEAjiiMSRjk-MOXUAlL7TJNvveaShDh79bGwyzx83C74NkFq6Go6F3R51mt7wwHdzxo");'></div>
+<div>
+<p class="text-lg font-bold text-gray-900 dark:text-white">Olivia Bennett</p>
+<p class="text-base text-primary">Head of Content</p>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 text-center">
+<div class="h-32 w-32 rounded-full bg-cover bg-center bg-no-repeat shadow-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCCvcy5wFs2gMBz4FMn2HidYkFEKBDV5fdygpFOw24xRHm3JKNaNbQj38Nhr8csSwbxfgbVDRAhbs0kClWzjc3ot51dqGZPuoB8GIxvLsLq5jpJxREa1-Hpa587hoLdyV2d1n0e7_ZQZ82yFOrExaA47E6YVYrtfxLdfiLeEys4QcIagRjljtjLdVtIg-P6PhbkML8JC3dYpFv5d3-TGb-W2Hbjlt_RY7jySLm9wCFp3u_v1SPg08nadTLQSChb2gVVNQFrBo_o7_s");'></div>
+<div>
+<p class="text-lg font-bold text-gray-900 dark:text-white">Noah Thompson</p>
+<p class="text-base text-primary">Lead Developer</p>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 text-center">
+<div class="h-32 w-32 rounded-full bg-cover bg-center bg-no-repeat shadow-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOVASienjzWs1LgOEkqXPtLF4WXz0SiaNkxhdkyKLg8QSewvVUyPjlT4SIPtIdtfWhnGw-d6ckbOENhrhWRwE-zjpN-WvwJGL21ydV3iwmKAmpT-eTRhkt7WFK3IYZqXO5mmC9MfWNiNmJwfPMhxKrC211LNhUbYRSSfBHV0nSCSe844wUqOA9iLKd3BbtuRwSxKZT2RTJLZrYs6U-OqW6pSVCmVGHUc_jH2qMxeyWQf7jjMopkvE4dOMNe_ICWYUw6OSohj4OlrA");'></div>
+<div>
+<p class="text-lg font-bold text-gray-900 dark:text-white">Ava Harper</p>
+<p class="text-base text-primary">Marketing Director</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="border-t border-gray-200/50 dark:border-gray-700/50">
+<div class="mx-auto max-w-7xl px-6 py-12">
+<div class="flex flex-col items-center justify-center gap-6 text-center md:flex-row md:justify-between">
+<div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+<a class="text-sm text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">Terms of Service</a>
+<a class="text-sm text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">Privacy Policy</a>
+<a class="text-sm text-gray-600 hover:text-primary dark:text-gray-400 dark:hover:text-primary" href="#">Contact Us</a>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">© 2024 Streamr. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>
